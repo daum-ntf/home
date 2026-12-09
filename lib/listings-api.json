@@ -78,7 +78,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 0,
     "beginDate": "2026.12.15",
-    "detailFetchedAt": "2026-12-08T04:17:57.857Z"
+    "detailFetchedAt": "2026-12-09T01:22:54.151Z"
   },
   {
     "id": "lh-sale-0000061221",
@@ -159,7 +159,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 1,
     "beginDate": "2026.12.15",
-    "detailFetchedAt": "2026-12-08T04:17:57.758Z"
+    "detailFetchedAt": "2026-12-09T01:22:53.518Z"
   },
   {
     "id": "lh-sale-2015122300021169",
@@ -231,7 +231,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021169&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 2,
-    "detailFetchedAt": "2026-12-08T04:17:58.127Z"
+    "detailFetchedAt": "2026-12-09T01:22:54.284Z"
   },
   {
     "id": "lh-sale-0000061225",
@@ -335,7 +335,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061223&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 4,
     "beginDate": "2026.12.15",
-    "detailFetchedAt": "2026-12-08T04:17:58.575Z"
+    "detailFetchedAt": "2026-12-09T01:22:54.183Z"
   },
   {
     "id": "lh-sale-0000061217",
@@ -456,7 +456,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061217&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 5,
     "beginDate": "2026.12.07",
-    "detailFetchedAt": "2026-12-08T04:17:57.997Z"
+    "detailFetchedAt": "2026-12-09T01:22:54.203Z"
   },
   {
     "id": "lh-sale-2015122300021114",
@@ -743,7 +743,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061211&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 10,
     "beginDate": "2026.12.07",
-    "detailFetchedAt": "2026-12-08T04:17:58.542Z"
+    "detailFetchedAt": "2026-12-09T01:22:54.825Z"
   },
   {
     "id": "lh-sale-0000061207",
@@ -913,7 +913,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021006&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 13,
-    "detailFetchedAt": "2026-12-08T04:17:58.680Z"
+    "detailFetchedAt": "2026-12-09T01:22:54.878Z"
   },
   {
     "id": "lh-sale-2015122300021009",
@@ -1701,7 +1701,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020906&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 23,
-    "detailFetchedAt": "2026-12-08T04:17:59.027Z"
+    "detailFetchedAt": "2026-12-09T01:22:55.069Z"
   },
   {
     "id": "lh-rental-2015122300021179",
@@ -1716,10 +1716,11 @@
     "status": "upcoming",
     "deadline": "2026.12.23",
     "announceDate": "2026.12.08",
-    "address": "",
-    "lat": 35.916120968734305,
-    "lng": 126.93392797500606,
-    "geocoded": "kakao-name",
+    "winnerAt": "2027.02.18",
+    "address": "전북특별자치도 익산시 목천로 30-14 ",
+    "lat": 35.9155885954121,
+    "lng": 126.934078983255,
+    "geocoded": "kakao-address",
     "area": "",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
@@ -1754,6 +1755,7 @@
     "status": "upcoming",
     "deadline": "2026.12.30",
     "announceDate": "2026.12.08",
+    "winnerAt": "2027.02.25",
     "address": "",
     "lat": 37.5161333,
     "lng": 129.1054,
@@ -1802,7 +1804,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
     "thumbSeed": 25,
-    "detailFetchedAt": "2026-12-08T04:17:59.393Z"
+    "detailFetchedAt": "2026-12-09T01:22:55.245Z"
   },
   {
     "id": "lh-rental-2015122300021172",
@@ -1938,7 +1940,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021172.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
     "thumbSeed": 26,
-    "detailFetchedAt": "2026-12-08T04:17:59.834Z"
+    "detailFetchedAt": "2026-12-09T01:22:55.916Z"
   },
   {
     "id": "lh-rental-2015122300020605",
@@ -2062,7 +2064,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021161.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
     "thumbSeed": 28,
-    "detailFetchedAt": "2026-12-08T04:17:59.760Z"
+    "detailFetchedAt": "2026-12-09T01:22:55.731Z"
   },
   {
     "id": "lh-rental-2015122300021155",
@@ -2134,7 +2136,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021155&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 29,
-    "detailFetchedAt": "2026-12-08T04:18:00.055Z"
+    "detailFetchedAt": "2026-12-09T01:22:55.777Z"
   },
   {
     "id": "lh-rental-2015122300021164",
@@ -2190,7 +2192,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021164&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
     "thumbSeed": 30,
-    "detailFetchedAt": "2026-12-08T04:18:00.093Z"
+    "detailFetchedAt": "2026-12-09T01:22:55.990Z"
   },
   {
     "id": "lh-rental-2015122300021116",
@@ -2262,7 +2264,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021116.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021116&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
     "thumbSeed": 31,
-    "detailFetchedAt": "2026-12-08T04:18:00.290Z"
+    "detailFetchedAt": "2026-12-09T01:22:56.323Z"
   },
   {
     "id": "lh-rental-2015122300021165",
@@ -2318,7 +2320,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021165&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 32,
-    "detailFetchedAt": "2026-12-08T04:18:00.642Z"
+    "detailFetchedAt": "2026-12-09T01:22:56.488Z"
   },
   {
     "id": "lh-rental-2015122300021162",
@@ -2374,7 +2376,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021162.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021162&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 33,
-    "detailFetchedAt": "2026-12-08T04:18:00.666Z"
+    "detailFetchedAt": "2026-12-09T01:22:56.617Z"
   },
   {
     "id": "lh-rental-2015122300021145",
@@ -2470,7 +2472,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021145.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021145&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
     "thumbSeed": 34,
-    "detailFetchedAt": "2026-12-08T04:18:01.070Z"
+    "detailFetchedAt": "2026-12-09T01:22:56.937Z"
   },
   {
     "id": "lh-rental-2015122300021159",
@@ -2534,7 +2536,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021159&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 35,
-    "detailFetchedAt": "2026-12-08T04:18:00.930Z"
+    "detailFetchedAt": "2026-12-09T01:22:56.713Z"
   },
   {
     "id": "lh-rental-2015122300021147",
@@ -2598,7 +2600,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021147&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 36,
-    "detailFetchedAt": "2026-12-08T04:18:01.129Z"
+    "detailFetchedAt": "2026-12-09T01:22:57.178Z"
   },
   {
     "id": "lh-rental-2015122300021148",
@@ -2954,7 +2956,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021133.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021133&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 40,
-    "detailFetchedAt": "2026-12-08T04:18:01.481Z"
+    "detailFetchedAt": "2026-12-09T01:22:57.330Z"
   },
   {
     "id": "lh-rental-2015122300021135",
@@ -2966,7 +2968,7 @@
     "agency": "LH",
     "district": "대전광역시",
     "districtId": "daejeon",
-    "status": "upcoming",
+    "status": "open",
     "deadline": "2026.12.14",
     "announceDate": "2026.11.25",
     "winnerAt": "2027.03.30",
@@ -3058,7 +3060,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021135.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021135&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
     "thumbSeed": 41,
-    "detailFetchedAt": "2026-12-08T04:18:01.973Z"
+    "detailFetchedAt": "2026-12-09T01:22:57.746Z"
   },
   {
     "id": "lh-rental-2015122300021055",
@@ -3114,7 +3116,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021055.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021055&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 42,
-    "detailFetchedAt": "2026-12-08T04:18:01.927Z"
+    "detailFetchedAt": "2026-12-09T01:22:57.575Z"
   },
   {
     "id": "lh-rental-2015122300021054",
@@ -3170,7 +3172,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021054.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021054&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 43,
-    "detailFetchedAt": "2026-12-08T04:18:02.035Z"
+    "detailFetchedAt": "2026-12-09T01:22:57.785Z"
   },
   {
     "id": "lh-rental-2015122300021129",
@@ -3182,7 +3184,7 @@
     "agency": "LH",
     "district": "전북특별자치도",
     "districtId": "jeonbuk",
-    "status": "upcoming",
+    "status": "open",
     "deadline": "2026.12.09",
     "announceDate": "2026.11.25",
     "winnerAt": "2027.02.05",
@@ -3226,7 +3228,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021129&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
     "thumbSeed": 44,
-    "detailFetchedAt": "2026-12-08T04:18:02.174Z"
+    "detailFetchedAt": "2026-12-09T01:22:58.043Z"
   },
   {
     "id": "lh-rental-2015122300021132",
@@ -3314,7 +3316,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021132&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
     "thumbSeed": 45,
-    "detailFetchedAt": "2026-12-08T04:18:02.601Z"
+    "detailFetchedAt": "2026-12-09T01:22:58.275Z"
   },
   {
     "id": "lh-rental-2015122300021128",
@@ -3378,7 +3380,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021128.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021128&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
     "thumbSeed": 46,
-    "detailFetchedAt": "2026-12-08T04:18:02.764Z"
+    "detailFetchedAt": "2026-12-09T01:22:58.310Z"
   },
   {
     "id": "lh-rental-2015122300021124",
@@ -4564,7 +4566,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021111&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
     "thumbSeed": 59,
-    "detailFetchedAt": "2026-12-08T04:18:02.908Z"
+    "detailFetchedAt": "2026-12-09T01:22:58.552Z"
   },
   {
     "id": "lh-rental-2015122300021110",
@@ -6436,48 +6438,46 @@
     "agency": "LH",
     "district": "경기도",
     "districtId": "gyeonggi",
-    "status": "upcoming",
+    "status": "closed",
     "deadline": "2026.12.08",
     "announceDate": "2026.11.16",
     "address": "",
-    "lat": 37.4708772,
-    "lng": 127.1488376,
-    "geocoded": "official-page",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
     "area": "55.81~55.99",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
     "depositRange": null,
     "rentRange": null,
     "priceUnverified": true,
-    "priceSource": "lh-official-table",
+    "priceSource": "lh-api",
     "complexes": [
       {
         "name": null,
         "rows": [
           {
-            "houseType": "55A",
+            "houseType": "55.81",
             "area": 55.81,
-            "supplyTotal": 101,
-            "supplyThisRound": 2,
             "deposit": null,
-            "rent": null
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
           },
           {
-            "houseType": "55B-2",
+            "houseType": "55.99",
             "area": 55.99,
-            "supplyTotal": 24,
-            "supplyThisRound": 1,
             "deposit": null,
-            "rent": null
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
           }
-        ],
-        "lat": 37.4708772,
-        "lng": 127.1488376
+        ]
       }
     ],
     "salePriceManwon": null,
-    "supplyUnits": 3,
-    "totalUnits": 125,
+    "supplyUnits": null,
+    "totalUnits": null,
     "complexName": null,
     "pnu": null,
     "houseType": null,
@@ -6486,8 +6486,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2024/LSE/11/18/2024111859526857.jpg",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021058.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021058&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=40&mi=1026",
-    "thumbSeed": 77,
-    "detailFetchedAt": "2026-12-08T04:18:06.007Z"
+    "thumbSeed": 77
   },
   {
     "id": "lh-rental-2015122300021068",
@@ -6807,7 +6806,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021075&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
     "thumbSeed": 82,
-    "detailFetchedAt": "2026-12-08T04:18:03.149Z"
+    "detailFetchedAt": "2026-12-09T01:22:58.634Z"
   },
   {
     "id": "lh-rental-2015122300021071",
@@ -7659,7 +7658,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021036.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021036&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
     "thumbSeed": 92,
-    "detailFetchedAt": "2026-12-08T04:18:03.938Z"
+    "detailFetchedAt": "2026-12-09T01:22:59.122Z"
   },
   {
     "id": "lh-rental-2015122300021019",
@@ -11177,7 +11176,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020974&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 139,
-    "detailFetchedAt": "2026-12-08T04:18:03.800Z"
+    "detailFetchedAt": "2026-12-09T01:22:58.911Z"
   },
   {
     "id": "lh-rental-2015122300020962",
@@ -11727,56 +11726,53 @@
     "agency": "LH",
     "district": "경상북도",
     "districtId": "gyeongbuk",
-    "status": "upcoming",
+    "status": "closed",
     "deadline": "2026.12.08",
     "announceDate": "2026.10.28",
-    "winnerAt": "2026.12.08",
     "address": "",
-    "lat": 35.9606811,
-    "lng": 129.5026716,
-    "geocoded": "official-page",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
     "area": "21.83~26.58",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
     "depositRange": null,
     "rentRange": null,
     "priceUnverified": true,
-    "priceSource": "lh-official-table",
+    "priceSource": "lh-api",
     "complexes": [
       {
         "name": null,
         "rows": [
           {
-            "houseType": "21A(청년,산단근로자,고령자,통합일반)",
+            "houseType": "21.83",
             "area": 21.83,
-            "supplyTotal": null,
-            "supplyThisRound": 48,
             "deposit": null,
-            "rent": null
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
           },
           {
-            "houseType": "26A(청년,산단근로자, 고령자,통합일반)",
+            "houseType": "26.58",
             "area": 26.58,
-            "supplyTotal": null,
-            "supplyThisRound": 98,
             "deposit": null,
-            "rent": null
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
           },
           {
-            "houseType": "26B(고령자-주거취약)",
+            "houseType": "26.58",
             "area": 26.58,
-            "supplyTotal": null,
-            "supplyThisRound": 32,
             "deposit": null,
-            "rent": null
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
           }
-        ],
-        "lat": 35.9606811,
-        "lng": 129.5026716
+        ]
       }
     ],
     "salePriceManwon": null,
-    "supplyUnits": 178,
+    "supplyUnits": null,
     "totalUnits": null,
     "complexName": null,
     "pnu": null,
@@ -11786,8 +11782,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020963&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-    "thumbSeed": 147,
-    "detailFetchedAt": "2026-12-08T04:18:03.823Z"
+    "thumbSeed": 147
   },
   {
     "id": "lh-rental-2015122300020985",
@@ -15644,78 +15639,19 @@
     "thumbSeed": 195
   },
   {
-    "id": "lh-rental-2015122300020892",
-    "pblancId": "2015122300020892",
-    "title": "[정정공고]군산구암 국민임대주택 예비입주자 모집 공고('26.9.15.)",
-    "noticeTitle": "[정정공고]군산구암 국민임대주택 예비입주자 모집 공고('26.9.15.)",
-    "type": "nation",
-    "scope": "single",
+    "id": "lh-rental-2015122300021182",
+    "pblancId": "2015122300021182",
+    "title": "[정정공고]충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)",
+    "noticeTitle": "[정정공고]충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)",
+    "type": "integ",
+    "scope": "regional",
     "agency": "LH",
-    "district": "전북특별자치도",
-    "districtId": "jeonbuk",
-    "status": "closed",
-    "deadline": "2026.09.29",
-    "announceDate": "2026.10.08",
-    "address": "",
-    "lat": null,
-    "lng": null,
-    "geocoded": "none",
-    "area": "51.94~59.76",
-    "depositManwon": 0,
-    "monthlyRentManwon": 0,
-    "depositRange": null,
-    "rentRange": null,
-    "priceUnverified": true,
-    "priceSource": "lh-api",
-    "complexes": [
-      {
-        "name": null,
-        "rows": [
-          {
-            "houseType": "51.94",
-            "area": 51.94,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          },
-          {
-            "houseType": "59.76",
-            "area": 59.76,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          }
-        ]
-      }
-    ],
-    "salePriceManwon": null,
-    "supplyUnits": null,
-    "totalUnits": null,
-    "complexName": null,
-    "pnu": null,
-    "houseType": null,
-    "heatMethod": null,
-    "parkngCo": null,
-    "coverPhotoUrl": null,
-    "coverPhotoLocal": null,
-    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020892&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 196
-  },
-  {
-    "id": "lh-rental-2015122300020893",
-    "pblancId": "2015122300020893",
-    "title": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
-    "noticeTitle": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
-    "type": "nation",
-    "scope": "single",
-    "agency": "LH",
-    "district": "전북특별자치도",
-    "districtId": "jeonbuk",
-    "status": "closed",
-    "deadline": "2026.10.22",
-    "announceDate": "2026.10.08",
+    "district": "충청북도",
+    "districtId": "chungbuk",
+    "status": "open",
+    "deadline": "2026.12.09",
+    "announceDate": "2026.12.08",
+    "winnerAt": "2027.01.21",
     "address": "",
     "lat": null,
     "lng": null,
@@ -15738,8 +15674,8 @@
     "parkngCo": null,
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
-    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020893&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 197
+    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021182&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+    "thumbSeed": 196
   },
   {
     "id": "lh-rental-2015122300021166",
@@ -15778,7 +15714,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
-    "thumbSeed": 198
+    "thumbSeed": 197
   },
   {
     "id": "lh-rental-2015122300021160",
@@ -15817,7 +15753,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 199
+    "thumbSeed": 198
   },
   {
     "id": "lh-rental-2015122300021163",
@@ -15856,7 +15792,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 200
+    "thumbSeed": 199
   },
   {
     "id": "lh-rental-2015122300021157",
@@ -15895,7 +15831,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021157&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 201
+    "thumbSeed": 200
   },
   {
     "id": "lh-rental-2015122300021156",
@@ -15934,7 +15870,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 202
+    "thumbSeed": 201
   },
   {
     "id": "lh-rental-2015122300021127",
@@ -15973,7 +15909,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021127&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 203
+    "thumbSeed": 202
   },
   {
     "id": "lh-rental-2015122300021126",
@@ -16012,7 +15948,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021126&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 204
+    "thumbSeed": 203
   },
   {
     "id": "lh-rental-2015122300021136",
@@ -16051,7 +15987,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021136&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 205
+    "thumbSeed": 204
   },
   {
     "id": "lh-rental-2015122300021105",
@@ -16090,7 +16026,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 206
+    "thumbSeed": 205
   },
   {
     "id": "lh-rental-2015122300021086",
@@ -16129,7 +16065,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 207
+    "thumbSeed": 206
   },
   {
     "id": "lh-rental-2015122300021134",
@@ -16167,7 +16103,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021134&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 208
+    "thumbSeed": 207
   },
   {
     "id": "lh-rental-2015122300020998",
@@ -16205,7 +16141,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020998&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 209
+    "thumbSeed": 208
   },
   {
     "id": "lh-rental-2015122300021118",
@@ -16569,7 +16505,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021118&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 210
+    "thumbSeed": 209
   },
   {
     "id": "lh-rental-2015122300021074",
@@ -16607,7 +16543,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021074&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 211
+    "thumbSeed": 210
   },
   {
     "id": "lh-rental-2015122300021072",
@@ -16645,7 +16581,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021072&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 212
+    "thumbSeed": 211
   },
   {
     "id": "lh-rental-2015122300021077",
@@ -16683,7 +16619,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021077&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 213
+    "thumbSeed": 212
   },
   {
     "id": "lh-rental-2015122300020997",
@@ -16959,7 +16895,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020997&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 214
+    "thumbSeed": 213
   },
   {
     "id": "lh-rental-2015122300020972",
@@ -17419,7 +17355,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020972&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 215
+    "thumbSeed": 214
   },
   {
     "id": "lh-rental-2015122300020965",
@@ -17457,7 +17393,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020965&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 216
+    "thumbSeed": 215
   },
   {
     "id": "lh-rental-2015122300020944",
@@ -17495,7 +17431,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020944&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 217
+    "thumbSeed": 216
   },
   {
     "id": "lh-rental-2015122300020933",
@@ -17533,7 +17469,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020933&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 218
+    "thumbSeed": 217
   },
   {
     "id": "lh-rental-2015122300020928",
@@ -17571,7 +17507,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020928&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 219
+    "thumbSeed": 218
   },
   {
     "id": "lh-rental-2015122300020945",
@@ -17871,7 +17807,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020945&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 220
+    "thumbSeed": 219
   },
   {
     "id": "lh-rental-2015122300020931",
@@ -18171,7 +18107,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020931&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 221
+    "thumbSeed": 220
   },
   {
     "id": "lh-rental-2015122300020918",
@@ -18209,7 +18145,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020918&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 222
+    "thumbSeed": 221
   },
   {
     "id": "lh-rental-2015122300020923",
@@ -18247,7 +18183,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020923&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 223
+    "thumbSeed": 222
   },
   {
     "id": "lh-rental-2015122300020934",
@@ -18285,7 +18221,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020934&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 224
+    "thumbSeed": 223
   },
   {
     "id": "lh-rental-2015122300020929",
@@ -18323,7 +18259,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020929&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 225
+    "thumbSeed": 224
   },
   {
     "id": "lh-rental-2015122300020927",
@@ -18361,7 +18297,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020927&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 226
+    "thumbSeed": 225
   },
   {
     "id": "lh-rental-2015122300020922",
@@ -18399,7 +18335,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020922&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 227
+    "thumbSeed": 226
   },
   {
     "id": "lh-rental-2015122300020900",
@@ -18437,7 +18373,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020900&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 228
+    "thumbSeed": 227
   },
   {
     "id": "lh-rental-2015122300020902",
@@ -18475,7 +18411,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020902&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 229
+    "thumbSeed": 228
   },
   {
     "id": "lh-rental-2015122300020901",
@@ -18513,7 +18449,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020901&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 230
+    "thumbSeed": 229
   },
   {
     "id": "lh-sale-2015122300021137",
@@ -18624,8 +18560,8 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/LSE/11/19/2026111969506092.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-2015122300021137.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021137&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-    "thumbSeed": 231,
-    "detailFetchedAt": "2026-12-08T04:18:04.768Z"
+    "thumbSeed": 230,
+    "detailFetchedAt": "2026-12-09T01:22:59.556Z"
   },
   {
     "id": "lh-sale-2015122300021062",
@@ -18685,7 +18621,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2023/LSE/11/29/2023112955291518.JPG",
     "coverPhotoLocal": "/lh-covers/lh-sale-2015122300021062.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021062&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-    "thumbSeed": 232
+    "thumbSeed": 231
   },
   {
     "id": "lh-sale-0000061204",
@@ -18762,7 +18698,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/11/04/2026110469295790.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-0000061204.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061204&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-    "thumbSeed": 233
+    "thumbSeed": 232
   },
   {
     "id": "lh-sale-0000061192",
@@ -18823,7 +18759,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/10/23/2025072462795203.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-0000061192.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061192&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-    "thumbSeed": 234
+    "thumbSeed": 233
   },
   {
     "id": "lh-sale-0000061199",
@@ -18908,7 +18844,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/11/02/2020122942609767.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-0000061199.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061199&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-    "thumbSeed": 235
+    "thumbSeed": 234
   },
   {
     "id": "lh-sale-0000061189",
@@ -18969,7 +18905,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/10/27/2026102769173647.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-0000061189.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061189&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-    "thumbSeed": 236
+    "thumbSeed": 235
   },
   {
     "id": "lh-sale-0000061197",
@@ -19022,7 +18958,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/10/29/2024010255746918.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-0000061197.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061197&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-    "thumbSeed": 237
+    "thumbSeed": 236
   },
   {
     "id": "lh-sale-2015122300020936",
@@ -19162,7 +19098,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/LSE/10/27/2026102769163602.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-2015122300020936.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020936&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-    "thumbSeed": 238
+    "thumbSeed": 237
   },
   {
     "id": "lh-sale-0000061165",
@@ -19231,7 +19167,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/10/12/2026042866645394.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-0000061165.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061165&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-    "thumbSeed": 239
+    "thumbSeed": 238
   },
   {
     "id": "lh-sale-2015122300020886",
@@ -19307,7 +19243,111 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2023/LSE/07/12/2023071253768250.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-2015122300020886.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020886&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-    "thumbSeed": 240
+    "thumbSeed": 239
+  },
+  {
+    "id": "lh-rental-2015122300020892",
+    "pblancId": "2015122300020892",
+    "title": "[정정공고]군산구암 국민임대주택 예비입주자 모집 공고('26.9.15.)",
+    "noticeTitle": "[정정공고]군산구암 국민임대주택 예비입주자 모집 공고('26.9.15.)",
+    "type": "nation",
+    "scope": "single",
+    "agency": "LH",
+    "district": "전북특별자치도",
+    "districtId": "jeonbuk",
+    "status": "closed",
+    "deadline": "2026.09.29",
+    "announceDate": "2026.10.08",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
+    "area": "51.94~59.76",
+    "depositManwon": 0,
+    "monthlyRentManwon": 0,
+    "depositRange": null,
+    "rentRange": null,
+    "priceUnverified": true,
+    "priceSource": "lh-api",
+    "complexes": [
+      {
+        "name": null,
+        "rows": [
+          {
+            "houseType": "51.94",
+            "area": 51.94,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          },
+          {
+            "houseType": "59.76",
+            "area": 59.76,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          }
+        ]
+      }
+    ],
+    "salePriceManwon": null,
+    "supplyUnits": null,
+    "totalUnits": null,
+    "complexName": null,
+    "pnu": null,
+    "houseType": null,
+    "heatMethod": null,
+    "parkngCo": null,
+    "coverPhotoUrl": null,
+    "coverPhotoLocal": null,
+    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020892&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+    "thumbSeed": 196,
+    "officialNoticeStatus": "접수마감",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
+    "collectionMethod": "official-detail-reconciliation"
+  },
+  {
+    "id": "lh-rental-2015122300020893",
+    "pblancId": "2015122300020893",
+    "title": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
+    "noticeTitle": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
+    "type": "nation",
+    "scope": "single",
+    "agency": "LH",
+    "district": "전북특별자치도",
+    "districtId": "jeonbuk",
+    "status": "closed",
+    "deadline": "2026.10.22",
+    "announceDate": "2026.10.08",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
+    "area": "",
+    "depositManwon": 0,
+    "monthlyRentManwon": 0,
+    "depositRange": null,
+    "rentRange": null,
+    "priceUnverified": true,
+    "priceSource": null,
+    "complexes": [],
+    "salePriceManwon": null,
+    "supplyUnits": null,
+    "totalUnits": null,
+    "complexName": null,
+    "pnu": null,
+    "houseType": null,
+    "heatMethod": null,
+    "parkngCo": null,
+    "coverPhotoUrl": null,
+    "coverPhotoLocal": null,
+    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020893&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+    "thumbSeed": 197,
+    "officialNoticeStatus": "접수마감",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
+    "collectionMethod": "official-detail-reconciliation"
   },
   {
     "id": "lh-rental-2015122300020854",
@@ -21621,7 +21661,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061183&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 19,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -21829,7 +21869,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020860&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 20,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -21886,7 +21926,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020823&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 21,
-    "detailFetchedAt": "2026-12-08T04:18:04.656Z",
+    "detailFetchedAt": "2026-12-09T01:22:59.229Z",
     "officialNoticeStatus": "공고중",
     "officialStatusCheckedAt": "2026-12-08T04:04:05.070Z",
     "collectionMethod": "official-detail-reconciliation"
@@ -21943,7 +21983,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020825&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
     "thumbSeed": 195,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -22038,7 +22078,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020858&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
     "thumbSeed": 196,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -22157,7 +22197,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020855&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
     "thumbSeed": 197,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -22212,7 +22252,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020824&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 198,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -22283,7 +22323,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020853&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
     "thumbSeed": 199,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -22324,7 +22364,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020821&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
     "thumbSeed": 237,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -22365,7 +22405,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020815&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
     "thumbSeed": 238,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -22406,7 +22446,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020814&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
     "thumbSeed": 239,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -22447,7 +22487,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020802&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
     "thumbSeed": 240,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -22488,7 +22528,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020835&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
     "thumbSeed": 241,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -22529,7 +22569,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020834&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
     "thumbSeed": 242,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -22601,7 +22641,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061179&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
     "thumbSeed": 255,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -25543,7 +25583,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061182&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 22,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -25606,7 +25646,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020822&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 193,
     "officialNoticeStatus": "접수마감",
-    "officialStatusCheckedAt": "2026-12-01T05:29:32.410Z",
+    "officialStatusCheckedAt": "2026-12-09T01:14:33.176Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -26695,7 +26735,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020799&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 21,
-    "detailFetchedAt": "2026-12-08T04:18:04.925Z",
+    "detailFetchedAt": "2026-12-09T01:22:59.380Z",
     "officialNoticeStatus": "공고중",
     "officialStatusCheckedAt": "2026-12-08T04:04:05.070Z",
     "collectionMethod": "official-detail-reconciliation"
@@ -45789,7 +45829,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020988&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 192,
-    "detailFetchedAt": "2026-12-08T04:18:04.753Z",
+    "detailFetchedAt": "2026-12-09T01:22:59.703Z",
     "officialNoticeStatus": "공고중",
     "officialStatusCheckedAt": "2026-12-08T04:04:05.070Z",
     "collectionMethod": "official-detail-reconciliation"
@@ -46077,7 +46117,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020649&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 196,
-    "detailFetchedAt": "2026-12-08T04:18:05.483Z",
+    "detailFetchedAt": "2026-12-09T01:22:59.974Z",
     "officialNoticeStatus": "정정공고중",
     "officialStatusCheckedAt": "2026-12-08T04:04:05.070Z",
     "collectionMethod": "official-detail-reconciliation"
@@ -50348,7 +50388,7 @@
     ],
     "depositRange": null,
     "rentRange": null,
-    "detailFetchedAt": "2026-12-08T04:18:05.590Z",
+    "detailFetchedAt": "2026-12-09T01:22:59.946Z",
     "officialNoticeStatus": "공고중",
     "officialStatusCheckedAt": "2026-12-08T04:04:05.070Z",
     "collectionMethod": "official-detail-reconciliation"
@@ -51855,7 +51895,7 @@
     ],
     "depositRange": null,
     "rentRange": null,
-    "detailFetchedAt": "2026-12-08T04:18:05.838Z",
+    "detailFetchedAt": "2026-12-09T01:23:00.258Z",
     "officialNoticeStatus": "공고중",
     "officialStatusCheckedAt": "2026-12-08T04:04:05.070Z",
     "collectionMethod": "official-detail-reconciliation"

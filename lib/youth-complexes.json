@@ -1,9 +1,24 @@
 [
   {
+    "homeCode": "20000620",
+    "homeName": "교대역 도무스서초",
+    "gu": "서초구",
+    "address": "서초구 서초동 1673-3",
+    "subway": "2,3호선 교대역 5번 출구 80m, 도보 1분",
+    "depositLowWon": 112000000,
+    "rentLowWon": 330000,
+    "totalUnits": 76,
+    "phone": "02-6239-0100",
+    "homepage": "https://domussc.com",
+    "lat": 0,
+    "lng": 0,
+    "photoUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=625a49df19f64bd3bda1849c3f5f298b&fileSn=1"
+  },
+  {
     "homeCode": "20000618",
     "homeName": "총신대입구(이수)역 브릭스 방배",
     "gu": "서초구",
-    "address": "서초구 방배동 1955번지",
+    "address": "서초구 방배동 1955",
     "subway": "4,7호선 총신대입구(이수)역 1번출구 150m, 도보 2분",
     "depositLowWon": 131000000,
     "rentLowWon": 320000,
@@ -742,11 +757,11 @@
     "subway": "4호선 쌍문역 3번출구 304m",
     "depositLowWon": 35200000,
     "rentLowWon": 278430,
-    "totalUnits": 288,
-    "phone": "02-6225-8801",
-    "homepage": "http://ghp.kr/",
-    "lat": 37.6458671,
-    "lng": 127.0325907,
+    "totalUnits": null,
+    "phone": "",
+    "homepage": "",
+    "lat": 0,
+    "lng": 0,
     "photoUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=918d842d96654fb0869326abeb575d78&fileSn=22"
   },
   {
