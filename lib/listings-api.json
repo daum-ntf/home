@@ -14,9 +14,9 @@
     "announceDate": "2026.12.15",
     "winnerAt": "2027.11.30",
     "address": "",
-    "lat": null,
-    "lng": null,
-    "geocoded": "none",
+    "lat": 36.32804266950655,
+    "lng": 127.44895663817833,
+    "geocoded": "kakao-name",
     "area": "",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
@@ -117,7 +117,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 1,
     "beginDate": "2026.12.15",
-    "detailFetchedAt": "2026-12-16T08:11:56.274Z"
+    "detailFetchedAt": "2026-12-16T22:47:57.030Z"
   },
   {
     "id": "lh-sale-0000061232",
@@ -198,7 +198,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 2,
     "beginDate": "2026.12.15",
-    "detailFetchedAt": "2026-12-16T08:11:56.250Z"
+    "detailFetchedAt": "2026-12-16T22:47:57.645Z"
   },
   {
     "id": "lh-sale-0000061230",
@@ -271,7 +271,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 3,
     "beginDate": "2026.12.21",
-    "detailFetchedAt": "2026-12-16T08:11:56.278Z"
+    "detailFetchedAt": "2026-12-16T22:47:57.605Z"
   },
   {
     "id": "lh-sale-0000061220",
@@ -344,7 +344,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061220&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 4,
     "beginDate": "2026.12.21",
-    "detailFetchedAt": "2026-12-16T08:11:55.634Z"
+    "detailFetchedAt": "2026-12-16T22:47:57.076Z"
   },
   {
     "id": "lh-sale-0000061218",
@@ -401,7 +401,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061218&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 5,
     "beginDate": "2026.12.16",
-    "detailFetchedAt": "2026-12-16T08:11:56.482Z"
+    "detailFetchedAt": "2026-12-16T22:47:57.995Z"
   },
   {
     "id": "lh-sale-0000061222",
@@ -482,7 +482,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 6,
     "beginDate": "2026.12.15",
-    "detailFetchedAt": "2026-12-16T08:11:56.504Z"
+    "detailFetchedAt": "2026-12-16T22:47:57.863Z"
   },
   {
     "id": "lh-sale-0000061221",
@@ -563,7 +563,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 7,
     "beginDate": "2026.12.15",
-    "detailFetchedAt": "2026-12-16T08:11:56.869Z"
+    "detailFetchedAt": "2026-12-16T22:47:57.935Z"
   },
   {
     "id": "lh-sale-2015122300021169",
@@ -635,7 +635,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021169&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 8,
-    "detailFetchedAt": "2026-12-16T08:11:57.231Z"
+    "detailFetchedAt": "2026-12-16T22:47:58.668Z"
   },
   {
     "id": "lh-sale-0000061225",
@@ -855,67 +855,6 @@
     "thumbSeed": 11
   },
   {
-    "id": "lh-sale-2015122300021113",
-    "pblancId": "2015122300021113",
-    "title": "[정정공고]경기남부권(수원 광교) 공가세대 일반매각 공고(무순위, 무주택세대구성원)",
-    "noticeTitle": "[정정공고]경기남부권(수원 광교) 공가세대 일반매각 공고(무순위, 무주택세대구성원)",
-    "type": "sale",
-    "scope": "single",
-    "agency": "LH",
-    "district": "경기도",
-    "districtId": "gyeonggi",
-    "status": "closed",
-    "deadline": "2026.11.24",
-    "announceDate": "2026.11.18",
-    "winnerAt": "2026.11.26",
-    "address": "",
-    "lat": null,
-    "lng": null,
-    "geocoded": "none",
-    "area": "84.81~84.92",
-    "depositManwon": 0,
-    "monthlyRentManwon": 0,
-    "depositRange": null,
-    "rentRange": null,
-    "priceUnverified": true,
-    "priceSource": "lh-api",
-    "complexes": [
-      {
-        "name": null,
-        "rows": [
-          {
-            "houseType": "84.81",
-            "area": 84.81,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          },
-          {
-            "houseType": "84.92",
-            "area": 84.92,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          }
-        ]
-      }
-    ],
-    "salePriceManwon": null,
-    "supplyUnits": null,
-    "totalUnits": null,
-    "complexName": null,
-    "pnu": null,
-    "houseType": null,
-    "heatMethod": null,
-    "parkngCo": null,
-    "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload/LSP/OLD/ftproot/Apt/845/26블록 단지조감도(2).JPG",
-    "coverPhotoLocal": "/lh-covers/lh-sale-2015122300021113.jpg",
-    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021113&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
-    "thumbSeed": 12
-  },
-  {
     "id": "lh-sale-2015122300021114",
     "pblancId": "2015122300021114",
     "title": "[정정공고]경기남부권(안성 동인힐타운) 다세대주택 공가세대 일반매각 공고(무순위, 무주택세대구성원)",
@@ -982,6 +921,67 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021114&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
+    "thumbSeed": 12
+  },
+  {
+    "id": "lh-sale-2015122300021113",
+    "pblancId": "2015122300021113",
+    "title": "[정정공고]경기남부권(수원 광교) 공가세대 일반매각 공고(무순위, 무주택세대구성원)",
+    "noticeTitle": "[정정공고]경기남부권(수원 광교) 공가세대 일반매각 공고(무순위, 무주택세대구성원)",
+    "type": "sale",
+    "scope": "single",
+    "agency": "LH",
+    "district": "경기도",
+    "districtId": "gyeonggi",
+    "status": "closed",
+    "deadline": "2026.11.24",
+    "announceDate": "2026.11.18",
+    "winnerAt": "2026.11.26",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
+    "area": "84.81~84.92",
+    "depositManwon": 0,
+    "monthlyRentManwon": 0,
+    "depositRange": null,
+    "rentRange": null,
+    "priceUnverified": true,
+    "priceSource": "lh-api",
+    "complexes": [
+      {
+        "name": null,
+        "rows": [
+          {
+            "houseType": "84.81",
+            "area": 84.81,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          },
+          {
+            "houseType": "84.92",
+            "area": 84.92,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          }
+        ]
+      }
+    ],
+    "salePriceManwon": null,
+    "supplyUnits": null,
+    "totalUnits": null,
+    "complexName": null,
+    "pnu": null,
+    "houseType": null,
+    "heatMethod": null,
+    "parkngCo": null,
+    "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload/LSP/OLD/ftproot/Apt/845/26블록 단지조감도(2).JPG",
+    "coverPhotoLocal": "/lh-covers/lh-sale-2015122300021113.jpg",
+    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021113&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 13
   },
   {
@@ -1060,9 +1060,9 @@
     "announceDate": "2026.11.18",
     "winnerAt": "2027.10.30",
     "address": "",
-    "lat": null,
-    "lng": null,
-    "geocoded": "none",
+    "lat": 36.32804266950655,
+    "lng": 127.44895663817833,
+    "geocoded": "kakao-name",
     "area": "",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
@@ -1305,7 +1305,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021006&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 19,
-    "detailFetchedAt": "2026-12-16T08:11:57.383Z"
+    "detailFetchedAt": "2026-12-16T22:47:58.871Z"
   },
   {
     "id": "lh-sale-2015122300021009",
@@ -2020,6 +2020,7 @@
     "status": "upcoming",
     "deadline": "2027.01.08",
     "announceDate": "2026.12.16",
+    "winnerAt": "2027.04.29",
     "address": "",
     "lat": 36.1445969,
     "lng": 128.097527,
@@ -2060,7 +2061,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021215.png",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021215&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
     "thumbSeed": 29,
-    "detailFetchedAt": "2026-12-16T08:11:57.428Z"
+    "detailFetchedAt": "2026-12-16T22:47:58.773Z"
   },
   {
     "id": "lh-rental-2015122300021224",
@@ -2132,7 +2133,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021224.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
     "thumbSeed": 30,
-    "detailFetchedAt": "2026-12-16T08:11:57.674Z"
+    "detailFetchedAt": "2026-12-16T22:47:59.157Z"
   },
   {
     "id": "lh-rental-2015122300021219",
@@ -2204,7 +2205,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021219.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021219&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
     "thumbSeed": 31,
-    "detailFetchedAt": "2026-12-16T08:11:57.696Z"
+    "detailFetchedAt": "2026-12-16T22:47:59.319Z"
   },
   {
     "id": "lh-rental-2015122300021205",
@@ -2356,7 +2357,63 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021205.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021205&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
     "thumbSeed": 32,
-    "detailFetchedAt": "2026-12-16T08:11:58.358Z"
+    "detailFetchedAt": "2026-12-16T22:47:59.910Z"
+  },
+  {
+    "id": "lh-rental-2015122300021210",
+    "pblancId": "2015122300021210",
+    "title": "광주첨단 H-1BL 행복주택 예비입주자 모집(2026.12.15.공고)",
+    "noticeTitle": "광주첨단 H-1BL 행복주택 예비입주자 모집(2026.12.15.공고)",
+    "type": "happy",
+    "scope": "single",
+    "agency": "LH",
+    "district": "전남광주통합특별시",
+    "districtId": null,
+    "status": "upcoming",
+    "deadline": "2026.12.30",
+    "announceDate": "2026.12.15",
+    "winnerAt": "2027.04.22",
+    "address": "",
+    "lat": 35.2182673,
+    "lng": 126.8425693,
+    "geocoded": "official-page",
+    "area": "21.88",
+    "depositManwon": 0,
+    "monthlyRentManwon": 0,
+    "depositRange": null,
+    "rentRange": null,
+    "priceUnverified": true,
+    "priceSource": "lh-official-table",
+    "complexes": [
+      {
+        "name": null,
+        "rows": [
+          {
+            "houseType": "21형(창업(주거약자용))",
+            "area": 21.88,
+            "supplyTotal": null,
+            "supplyThisRound": 10,
+            "deposit": null,
+            "rent": null
+          }
+        ],
+        "lat": 35.2182673,
+        "lng": 126.8425693
+      }
+    ],
+    "salePriceManwon": null,
+    "supplyUnits": null,
+    "totalUnits": null,
+    "complexName": null,
+    "pnu": null,
+    "houseType": null,
+    "heatMethod": null,
+    "parkngCo": null,
+    "coverPhotoUrl": null,
+    "coverPhotoLocal": null,
+    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021210&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+    "thumbSeed": 33,
+    "detailFetchedAt": "2026-12-16T22:47:59.456Z"
   },
   {
     "id": "lh-rental-2015122300021211",
@@ -2419,64 +2476,8 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2019/LSE/09/24/2019092437295544.jpg",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021211.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021211&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-    "thumbSeed": 33,
-    "detailFetchedAt": "2026-12-16T08:11:58.100Z"
-  },
-  {
-    "id": "lh-rental-2015122300021210",
-    "pblancId": "2015122300021210",
-    "title": "광주첨단 H-1BL 행복주택 예비입주자 모집(2026.12.15.공고)",
-    "noticeTitle": "광주첨단 H-1BL 행복주택 예비입주자 모집(2026.12.15.공고)",
-    "type": "happy",
-    "scope": "single",
-    "agency": "LH",
-    "district": "전남광주통합특별시",
-    "districtId": null,
-    "status": "upcoming",
-    "deadline": "2026.12.30",
-    "announceDate": "2026.12.15",
-    "winnerAt": "2027.04.22",
-    "address": "",
-    "lat": 35.2182673,
-    "lng": 126.8425693,
-    "geocoded": "official-page",
-    "area": "21.88",
-    "depositManwon": 0,
-    "monthlyRentManwon": 0,
-    "depositRange": null,
-    "rentRange": null,
-    "priceUnverified": true,
-    "priceSource": "lh-official-table",
-    "complexes": [
-      {
-        "name": null,
-        "rows": [
-          {
-            "houseType": "21형(창업(주거약자용))",
-            "area": 21.88,
-            "supplyTotal": null,
-            "supplyThisRound": 10,
-            "deposit": null,
-            "rent": null
-          }
-        ],
-        "lat": 35.2182673,
-        "lng": 126.8425693
-      }
-    ],
-    "salePriceManwon": null,
-    "supplyUnits": null,
-    "totalUnits": null,
-    "complexName": null,
-    "pnu": null,
-    "houseType": null,
-    "heatMethod": null,
-    "parkngCo": null,
-    "coverPhotoUrl": null,
-    "coverPhotoLocal": null,
-    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021210&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
     "thumbSeed": 34,
-    "detailFetchedAt": "2026-12-16T08:11:58.264Z"
+    "detailFetchedAt": "2026-12-16T22:47:59.722Z"
   },
   {
     "id": "lh-rental-2015122300021199",
@@ -2580,7 +2581,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021199.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021199&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
     "thumbSeed": 35,
-    "detailFetchedAt": "2026-12-16T08:11:58.679Z"
+    "detailFetchedAt": "2026-12-16T22:48:00.354Z"
   },
   {
     "id": "lh-rental-2015122300021185",
@@ -2636,7 +2637,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021185.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021185&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
     "thumbSeed": 36,
-    "detailFetchedAt": "2026-12-16T08:11:58.588Z"
+    "detailFetchedAt": "2026-12-16T22:48:00.349Z"
   },
   {
     "id": "lh-rental-2015122300021209",
@@ -2692,7 +2693,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021209&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 37,
-    "detailFetchedAt": "2026-12-16T08:11:58.995Z"
+    "detailFetchedAt": "2026-12-16T22:48:00.569Z"
   },
   {
     "id": "lh-rental-2015122300021175",
@@ -2748,7 +2749,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021175&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 38,
-    "detailFetchedAt": "2026-12-16T08:11:59.005Z"
+    "detailFetchedAt": "2026-12-16T22:48:00.816Z"
   },
   {
     "id": "lh-rental-2015122300021208",
@@ -2919,11 +2920,10 @@
     "status": "closed",
     "deadline": "2026.12.15",
     "announceDate": "2026.12.11",
-    "winnerAt": "2027.05.07",
-    "address": "경기도 하남시 덕풍동로 90 ",
+    "address": "",
     "lat": null,
     "lng": null,
-    "geocoded": "addr-only",
+    "geocoded": "none",
     "area": "39.48",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
@@ -3061,7 +3061,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
     "thumbSeed": 41,
-    "detailFetchedAt": "2026-12-16T08:11:59.344Z"
+    "detailFetchedAt": "2026-12-16T22:48:00.804Z"
   },
   {
     "id": "lh-rental-2015122300021191",
@@ -3197,7 +3197,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021191.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
     "thumbSeed": 42,
-    "detailFetchedAt": "2026-12-16T08:11:59.572Z"
+    "detailFetchedAt": "2026-12-16T22:48:01.645Z"
   },
   {
     "id": "lh-rental-2015122300021181",
@@ -3253,7 +3253,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021181.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021181&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 43,
-    "detailFetchedAt": "2026-12-16T08:11:59.540Z"
+    "detailFetchedAt": "2026-12-16T22:48:01.362Z"
   },
   {
     "id": "lh-rental-2015122300021184",
@@ -3317,7 +3317,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021184&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
     "thumbSeed": 44,
-    "detailFetchedAt": "2026-12-16T08:11:59.741Z"
+    "detailFetchedAt": "2026-12-16T22:48:01.493Z"
   },
   {
     "id": "lh-rental-2015122300021179",
@@ -3334,9 +3334,9 @@
     "announceDate": "2026.12.08",
     "winnerAt": "2027.02.18",
     "address": "전북특별자치도 익산시 목천로 30-14 ",
-    "lat": null,
-    "lng": null,
-    "geocoded": "addr-only",
+    "lat": 35.9155885954121,
+    "lng": 126.934078983255,
+    "geocoded": "kakao-address",
     "area": "",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
@@ -3420,7 +3420,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
     "thumbSeed": 46,
-    "detailFetchedAt": "2026-12-16T08:12:00.099Z"
+    "detailFetchedAt": "2026-12-16T22:48:01.766Z"
   },
   {
     "id": "lh-rental-2015122300021172",
@@ -3556,7 +3556,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021172.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
     "thumbSeed": 47,
-    "detailFetchedAt": "2026-12-16T08:12:00.474Z"
+    "detailFetchedAt": "2026-12-16T22:48:02.618Z"
   },
   {
     "id": "lh-rental-2015122300020605",
@@ -3639,11 +3639,10 @@
     "status": "closed",
     "deadline": "2026.12.15",
     "announceDate": "2026.12.04",
-    "winnerAt": "2027.05.07",
-    "address": "경기도 하남시 덕풍동로 90 ",
+    "address": "",
     "lat": null,
     "lng": null,
-    "geocoded": "addr-only",
+    "geocoded": "none",
     "area": "39.48",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
@@ -3801,7 +3800,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021164&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
     "thumbSeed": 51,
-    "detailFetchedAt": "2026-12-16T08:12:00.273Z"
+    "detailFetchedAt": "2026-12-16T22:48:02.180Z"
   },
   {
     "id": "lh-rental-2015122300021116",
@@ -3873,7 +3872,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021116.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021116&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
     "thumbSeed": 52,
-    "detailFetchedAt": "2026-12-16T08:12:00.547Z"
+    "detailFetchedAt": "2026-12-16T22:48:02.282Z"
   },
   {
     "id": "lh-rental-2015122300021165",
@@ -3929,7 +3928,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021165&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 53,
-    "detailFetchedAt": "2026-12-16T08:12:00.576Z"
+    "detailFetchedAt": "2026-12-16T22:48:02.348Z"
   },
   {
     "id": "lh-rental-2015122300021162",
@@ -3941,41 +3940,38 @@
     "agency": "LH",
     "district": "경상남도",
     "districtId": "gyeongnam",
-    "status": "upcoming",
+    "status": "closed",
     "deadline": "2026.12.16",
     "announceDate": "2026.12.02",
-    "winnerAt": "2027.03.16",
     "address": "",
-    "lat": 34.8537557,
-    "lng": 128.0133522,
-    "geocoded": "official-page",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
     "area": "26.7",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
     "depositRange": null,
     "rentRange": null,
     "priceUnverified": true,
-    "priceSource": "lh-official-table",
+    "priceSource": "lh-api",
     "complexes": [
       {
         "name": null,
         "rows": [
           {
-            "houseType": "26B(고령자용)",
+            "houseType": "26.7",
             "area": 26.7,
-            "supplyTotal": 24,
-            "supplyThisRound": 13,
             "deposit": null,
-            "rent": null
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
           }
-        ],
-        "lat": 34.8537557,
-        "lng": 128.0133522
+        ]
       }
     ],
     "salePriceManwon": null,
-    "supplyUnits": 13,
-    "totalUnits": 24,
+    "supplyUnits": null,
+    "totalUnits": null,
     "complexName": null,
     "pnu": null,
     "houseType": null,
@@ -3984,8 +3980,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2022/LSE/08/31/2022083149903085.jpg",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021162.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021162&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-    "thumbSeed": 54,
-    "detailFetchedAt": "2026-12-16T08:12:00.843Z"
+    "thumbSeed": 54
   },
   {
     "id": "lh-rental-2015122300021145",
@@ -4141,7 +4136,7 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021159&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 56,
-    "detailFetchedAt": "2026-12-16T08:12:00.997Z"
+    "detailFetchedAt": "2026-12-16T22:48:02.611Z"
   },
   {
     "id": "lh-rental-2015122300021147",
@@ -4153,49 +4148,46 @@
     "agency": "LH",
     "district": "강원특별자치도",
     "districtId": "gangwon",
-    "status": "upcoming",
+    "status": "closed",
     "deadline": "2026.12.16",
     "announceDate": "2026.11.30",
-    "winnerAt": "2027.04.26",
     "address": "",
-    "lat": 38.1969078,
-    "lng": 128.5749091,
-    "geocoded": "official-page",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
     "area": "26.37~31.32",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
     "depositRange": null,
     "rentRange": null,
     "priceUnverified": true,
-    "priceSource": "lh-official-table",
+    "priceSource": "lh-api",
     "complexes": [
       {
         "name": null,
         "rows": [
           {
-            "houseType": "39.1600",
+            "houseType": "26.37",
             "area": 26.37,
-            "supplyTotal": 239,
-            "supplyThisRound": 100,
             "deposit": null,
-            "rent": null
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
           },
           {
-            "houseType": "44.4900",
+            "houseType": "31.32",
             "area": 31.32,
-            "supplyTotal": 239,
-            "supplyThisRound": 100,
             "deposit": null,
-            "rent": null
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
           }
-        ],
-        "lat": 38.1969078,
-        "lng": 128.5749091
+        ]
       }
     ],
     "salePriceManwon": null,
     "supplyUnits": null,
-    "totalUnits": 478,
+    "totalUnits": null,
     "complexName": null,
     "pnu": null,
     "houseType": null,
@@ -4204,8 +4196,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021147&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-    "thumbSeed": 57,
-    "detailFetchedAt": "2026-12-16T08:12:01.333Z"
+    "thumbSeed": 57
   },
   {
     "id": "lh-rental-2015122300021148",
@@ -4517,41 +4508,38 @@
     "agency": "LH",
     "district": "강원특별자치도",
     "districtId": "gangwon",
-    "status": "upcoming",
+    "status": "closed",
     "deadline": "2026.12.16",
     "announceDate": "2026.11.26",
-    "winnerAt": "2027.03.16",
     "address": "",
-    "lat": 37.2791314,
-    "lng": 128.2770049,
-    "geocoded": "official-page",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
     "area": "26.98",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
     "depositRange": null,
     "rentRange": null,
     "priceUnverified": true,
-    "priceSource": "lh-official-table",
+    "priceSource": "lh-api",
     "complexes": [
       {
         "name": null,
         "rows": [
           {
-            "houseType": "26형",
+            "houseType": "26.98",
             "area": 26.98,
-            "supplyTotal": 60,
-            "supplyThisRound": 20,
             "deposit": null,
-            "rent": null
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
           }
-        ],
-        "lat": 37.2791314,
-        "lng": 128.2770049
+        ]
       }
     ],
     "salePriceManwon": null,
     "supplyUnits": null,
-    "totalUnits": 60,
+    "totalUnits": null,
     "complexName": null,
     "pnu": null,
     "houseType": null,
@@ -4560,8 +4548,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2021/LSE/08/27/2021082745435859.jpg",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021133.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021133&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-    "thumbSeed": 61,
-    "detailFetchedAt": "2026-12-16T08:12:01.255Z"
+    "thumbSeed": 61
   },
   {
     "id": "lh-rental-2015122300021135",
@@ -4664,58 +4651,6 @@
     "thumbSeed": 62
   },
   {
-    "id": "lh-rental-2015122300021054",
-    "pblancId": "2015122300021054",
-    "title": "옹진백령 영구임대(공공실버) 예비입주자 모집 공고",
-    "noticeTitle": "옹진백령 영구임대(공공실버) 예비입주자 모집 공고",
-    "type": "perm",
-    "scope": "single",
-    "agency": "LH",
-    "district": "인천광역시",
-    "districtId": "incheon",
-    "status": "closed",
-    "deadline": "2026.12.09",
-    "announceDate": "2026.11.25",
-    "address": "인천광역시 옹진군 백령면 백령로278번길 133-20",
-    "lat": null,
-    "lng": null,
-    "geocoded": "api1-addr-only",
-    "area": "26.8",
-    "depositManwon": 0,
-    "monthlyRentManwon": 0,
-    "depositRange": null,
-    "rentRange": null,
-    "priceUnverified": true,
-    "priceSource": "lh-api",
-    "complexes": [
-      {
-        "name": null,
-        "rows": [
-          {
-            "houseType": "26.8",
-            "area": 26.8,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          }
-        ]
-      }
-    ],
-    "salePriceManwon": null,
-    "supplyUnits": null,
-    "totalUnits": null,
-    "complexName": "옹진백령 공공실버주택",
-    "pnu": "2872033021109590004",
-    "houseType": "아파트",
-    "heatMethod": "개별가스난방",
-    "parkngCo": 0,
-    "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2019/LSE/09/05/2019090537110051.jpg",
-    "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021054.jpg",
-    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021054&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-    "thumbSeed": 63
-  },
-  {
     "id": "lh-rental-2015122300021055",
     "pblancId": "2015122300021055",
     "title": "옹진백령 영구임대(마을정비형) 예비입주자 모집 공고",
@@ -4765,6 +4700,58 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2019/LSE/09/06/2019090637126484.jpg",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021055.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021055&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+    "thumbSeed": 63
+  },
+  {
+    "id": "lh-rental-2015122300021054",
+    "pblancId": "2015122300021054",
+    "title": "옹진백령 영구임대(공공실버) 예비입주자 모집 공고",
+    "noticeTitle": "옹진백령 영구임대(공공실버) 예비입주자 모집 공고",
+    "type": "perm",
+    "scope": "single",
+    "agency": "LH",
+    "district": "인천광역시",
+    "districtId": "incheon",
+    "status": "closed",
+    "deadline": "2026.12.09",
+    "announceDate": "2026.11.25",
+    "address": "인천광역시 옹진군 백령면 백령로278번길 133-20",
+    "lat": 37.9764274398041,
+    "lng": 124.718690983169,
+    "geocoded": "api1-kakao-address",
+    "area": "26.8",
+    "depositManwon": 0,
+    "monthlyRentManwon": 0,
+    "depositRange": null,
+    "rentRange": null,
+    "priceUnverified": true,
+    "priceSource": "lh-api",
+    "complexes": [
+      {
+        "name": null,
+        "rows": [
+          {
+            "houseType": "26.8",
+            "area": 26.8,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          }
+        ]
+      }
+    ],
+    "salePriceManwon": null,
+    "supplyUnits": null,
+    "totalUnits": null,
+    "complexName": "옹진백령 공공실버주택",
+    "pnu": "2872033021109590004",
+    "houseType": "아파트",
+    "heatMethod": "개별가스난방",
+    "parkngCo": 0,
+    "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2019/LSE/09/05/2019090537110051.jpg",
+    "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021054.jpg",
+    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021054&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 64
   },
   {
@@ -5262,9 +5249,9 @@
     "deadline": "2026.12.02",
     "announceDate": "2026.11.19",
     "address": "인천광역시 남동구 은봉로 297",
-    "lat": null,
-    "lng": null,
-    "geocoded": "api1-addr-only",
+    "lat": 37.4058352966025,
+    "lng": 126.722375722642,
+    "geocoded": "api1-kakao-address",
     "area": "25.77~44.51",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
@@ -6692,9 +6679,9 @@
     "deadline": "2026.11.26",
     "announceDate": "2026.11.16",
     "address": "경기도 하남시 미사강변북로 25",
-    "lat": null,
-    "lng": null,
-    "geocoded": "api1-addr-only",
+    "lat": 37.5722130615518,
+    "lng": 127.18166621447,
+    "geocoded": "api1-kakao-address",
     "area": "",
     "depositManwon": 5235.2,
     "monthlyRentManwon": 50.733,
@@ -7403,130 +7390,6 @@
     "thumbSeed": 92
   },
   {
-    "id": "lh-rental-2015122300021008",
-    "pblancId": "2015122300021008",
-    "title": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
-    "noticeTitle": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
-    "type": "nation",
-    "scope": "single",
-    "agency": "LH",
-    "district": "경상북도",
-    "districtId": "gyeongbuk",
-    "status": "closed",
-    "deadline": "2026.12.03",
-    "announceDate": "2026.11.16",
-    "address": "",
-    "lat": null,
-    "lng": null,
-    "geocoded": "none",
-    "area": "26.9~59.88",
-    "depositManwon": 0,
-    "monthlyRentManwon": 0,
-    "depositRange": null,
-    "rentRange": null,
-    "priceUnverified": true,
-    "priceSource": "lh-api",
-    "complexes": [
-      {
-        "name": null,
-        "rows": [
-          {
-            "houseType": "36.55",
-            "area": 36.55,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          },
-          {
-            "houseType": "39.62",
-            "area": 39.62,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          },
-          {
-            "houseType": "46.9",
-            "area": 46.9,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          },
-          {
-            "houseType": "33.8",
-            "area": 33.8,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          },
-          {
-            "houseType": "39.9",
-            "area": 39.9,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          },
-          {
-            "houseType": "46.7",
-            "area": 46.7,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          },
-          {
-            "houseType": "36.66",
-            "area": 36.66,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          },
-          {
-            "houseType": "59.88",
-            "area": 59.88,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          },
-          {
-            "houseType": "26.9",
-            "area": 26.9,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          },
-          {
-            "houseType": "36.57",
-            "area": 36.57,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          }
-        ]
-      }
-    ],
-    "salePriceManwon": null,
-    "supplyUnits": null,
-    "totalUnits": null,
-    "complexName": null,
-    "pnu": null,
-    "houseType": null,
-    "heatMethod": null,
-    "parkngCo": null,
-    "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload/LSP/OLD/ftproot/Apt/648/조감도.jpg",
-    "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021008.jpg",
-    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021008&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 93
-  },
-  {
     "id": "lh-rental-2015122300021089",
     "pblancId": "2015122300021089",
     "title": "('26.11.16.) 고창무장, 고창황산, 김제검산3, 김제교동, 김제대검산, 순창경천, 순창풍산, 정읍농소 국민임대 예비자 모집 공고",
@@ -7712,7 +7575,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2022/LSE/04/27/2022042748198396.jpg",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021089.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021089&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 94
+    "thumbSeed": 93
   },
   {
     "id": "lh-rental-2015122300021067",
@@ -7852,7 +7715,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2018/LSE/07/12/2018071232660412.jpg",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021067.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021067&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 95
+    "thumbSeed": 94
   },
   {
     "id": "lh-rental-2015122300021061",
@@ -7920,7 +7783,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2017/LSE/09/15/2017091529963901.png",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021061.png",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021061&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 96
+    "thumbSeed": 95
   },
   {
     "id": "lh-rental-2015122300021034",
@@ -8004,6 +7867,130 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2023/LSE/08/08/2023080854062553.jpg",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021034.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021034&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+    "thumbSeed": 96
+  },
+  {
+    "id": "lh-rental-2015122300021008",
+    "pblancId": "2015122300021008",
+    "title": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
+    "noticeTitle": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
+    "type": "nation",
+    "scope": "single",
+    "agency": "LH",
+    "district": "경상북도",
+    "districtId": "gyeongbuk",
+    "status": "closed",
+    "deadline": "2026.12.03",
+    "announceDate": "2026.11.16",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
+    "area": "26.9~59.88",
+    "depositManwon": 0,
+    "monthlyRentManwon": 0,
+    "depositRange": null,
+    "rentRange": null,
+    "priceUnverified": true,
+    "priceSource": "lh-api",
+    "complexes": [
+      {
+        "name": null,
+        "rows": [
+          {
+            "houseType": "36.55",
+            "area": 36.55,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          },
+          {
+            "houseType": "39.62",
+            "area": 39.62,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          },
+          {
+            "houseType": "46.9",
+            "area": 46.9,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          },
+          {
+            "houseType": "33.8",
+            "area": 33.8,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          },
+          {
+            "houseType": "39.9",
+            "area": 39.9,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          },
+          {
+            "houseType": "46.7",
+            "area": 46.7,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          },
+          {
+            "houseType": "36.66",
+            "area": 36.66,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          },
+          {
+            "houseType": "59.88",
+            "area": 59.88,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          },
+          {
+            "houseType": "26.9",
+            "area": 26.9,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          },
+          {
+            "houseType": "36.57",
+            "area": 36.57,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          }
+        ]
+      }
+    ],
+    "salePriceManwon": null,
+    "supplyUnits": null,
+    "totalUnits": null,
+    "complexName": null,
+    "pnu": null,
+    "houseType": null,
+    "heatMethod": null,
+    "parkngCo": null,
+    "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload/LSP/OLD/ftproot/Apt/648/조감도.jpg",
+    "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021008.jpg",
+    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021008&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
     "thumbSeed": 97
   },
   {
@@ -8119,58 +8106,6 @@
     "thumbSeed": 99
   },
   {
-    "id": "lh-rental-2015122300021019",
-    "pblancId": "2015122300021019",
-    "title": "천안백석3 국민임대주택 예비입주자 모집공고(2026.11.16)",
-    "noticeTitle": "천안백석3 국민임대주택 예비입주자 모집공고(2026.11.16)",
-    "type": "nation",
-    "scope": "single",
-    "agency": "LH",
-    "district": "충청남도",
-    "districtId": "chungnam",
-    "status": "closed",
-    "deadline": "2026.11.27",
-    "announceDate": "2026.11.16",
-    "address": "",
-    "lat": null,
-    "lng": null,
-    "geocoded": "none",
-    "area": "59.64",
-    "depositManwon": 0,
-    "monthlyRentManwon": 0,
-    "depositRange": null,
-    "rentRange": null,
-    "priceUnverified": true,
-    "priceSource": "lh-api",
-    "complexes": [
-      {
-        "name": null,
-        "rows": [
-          {
-            "houseType": "59.64",
-            "area": 59.64,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          }
-        ]
-      }
-    ],
-    "salePriceManwon": null,
-    "supplyUnits": null,
-    "totalUnits": null,
-    "complexName": null,
-    "pnu": null,
-    "houseType": null,
-    "heatMethod": null,
-    "parkngCo": null,
-    "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2025/LSE/09/09/2025090963454177.jpg",
-    "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021019.jpg",
-    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021019&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 100
-  },
-  {
     "id": "lh-rental-2015122300021003",
     "pblancId": "2015122300021003",
     "title": "정읍상동2.3 국민임대주택 예비입주자 모집 공고",
@@ -8228,7 +8163,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021003&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 101
+    "thumbSeed": 100
   },
   {
     "id": "lh-rental-2015122300021095",
@@ -8288,7 +8223,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021095&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 102
+    "thumbSeed": 101
   },
   {
     "id": "lh-rental-2015122300021093",
@@ -8340,7 +8275,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2023/LSE/03/14/2023031452391667.PNG",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021093.png",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021093&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 103
+    "thumbSeed": 102
   },
   {
     "id": "lh-rental-2015122300021088",
@@ -8392,7 +8327,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2024/LSE/05/17/2024051757299108.jpg",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021088.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021088&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 104
+    "thumbSeed": 103
   },
   {
     "id": "lh-rental-2015122300021075",
@@ -8492,7 +8427,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021075&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 105
+    "thumbSeed": 104
   },
   {
     "id": "lh-rental-2015122300021071",
@@ -8568,7 +8503,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2020/LSE/02/14/2020021438988533.jpg",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021071.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021071&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 106
+    "thumbSeed": 105
   },
   {
     "id": "lh-rental-2015122300021064",
@@ -8652,7 +8587,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021064&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 107
+    "thumbSeed": 106
   },
   {
     "id": "lh-rental-2015122300021057",
@@ -8704,7 +8639,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021057&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 108
+    "thumbSeed": 107
   },
   {
     "id": "lh-rental-2015122300021056",
@@ -8820,7 +8755,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2019/LSE/10/30/2019103037721280.jpg",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021056.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021056&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 109
+    "thumbSeed": 108
   },
   {
     "id": "lh-rental-2015122300021048",
@@ -9008,7 +8943,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021048&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 110
+    "thumbSeed": 109
   },
   {
     "id": "lh-rental-2015122300021044",
@@ -9084,7 +9019,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2024/LSE/06/26/2024062657762838.jpg",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021044.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021044&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 111
+    "thumbSeed": 110
   },
   {
     "id": "lh-rental-2015122300021042",
@@ -9136,7 +9071,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2023/LSE/09/20/2023092054505552.jpg",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021042.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021042&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 112
+    "thumbSeed": 111
   },
   {
     "id": "lh-rental-2015122300021040",
@@ -9188,7 +9123,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2016/LSE/02/25/2016022526232360.png",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021040.png",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021040&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 113
+    "thumbSeed": 112
   },
   {
     "id": "lh-rental-2015122300021039",
@@ -9240,7 +9175,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021039&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 114
+    "thumbSeed": 113
   },
   {
     "id": "lh-rental-2015122300021036",
@@ -9340,6 +9275,58 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2016/LSE/05/30/2016053026716695.jpg",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021036.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021036&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+    "thumbSeed": 114
+  },
+  {
+    "id": "lh-rental-2015122300021019",
+    "pblancId": "2015122300021019",
+    "title": "천안백석3 국민임대주택 예비입주자 모집공고(2026.11.16)",
+    "noticeTitle": "천안백석3 국민임대주택 예비입주자 모집공고(2026.11.16)",
+    "type": "nation",
+    "scope": "single",
+    "agency": "LH",
+    "district": "충청남도",
+    "districtId": "chungnam",
+    "status": "closed",
+    "deadline": "2026.11.27",
+    "announceDate": "2026.11.16",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
+    "area": "59.64",
+    "depositManwon": 0,
+    "monthlyRentManwon": 0,
+    "depositRange": null,
+    "rentRange": null,
+    "priceUnverified": true,
+    "priceSource": "lh-api",
+    "complexes": [
+      {
+        "name": null,
+        "rows": [
+          {
+            "houseType": "59.64",
+            "area": 59.64,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          }
+        ]
+      }
+    ],
+    "salePriceManwon": null,
+    "supplyUnits": null,
+    "totalUnits": null,
+    "complexName": null,
+    "pnu": null,
+    "houseType": null,
+    "heatMethod": null,
+    "parkngCo": null,
+    "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2025/LSE/09/09/2025090963454177.jpg",
+    "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021019.jpg",
+    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021019&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
     "thumbSeed": 115
   },
   {
@@ -9615,118 +9602,6 @@
     "thumbSeed": 119
   },
   {
-    "id": "lh-rental-2015122300021020",
-    "pblancId": "2015122300021020",
-    "title": "원주무실5 국민임대주택 예비입주자 모집",
-    "noticeTitle": "원주무실5 국민임대주택 예비입주자 모집",
-    "type": "nation",
-    "scope": "single",
-    "agency": "LH",
-    "district": "강원특별자치도",
-    "districtId": "gangwon",
-    "status": "closed",
-    "deadline": "2026.12.01",
-    "announceDate": "2026.11.16",
-    "address": "",
-    "lat": null,
-    "lng": null,
-    "geocoded": "none",
-    "area": "51.93",
-    "depositManwon": 0,
-    "monthlyRentManwon": 0,
-    "depositRange": null,
-    "rentRange": null,
-    "priceUnverified": true,
-    "priceSource": "lh-api",
-    "complexes": [
-      {
-        "name": null,
-        "rows": [
-          {
-            "houseType": "51.93",
-            "area": 51.93,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          }
-        ]
-      }
-    ],
-    "salePriceManwon": null,
-    "supplyUnits": null,
-    "totalUnits": null,
-    "complexName": null,
-    "pnu": null,
-    "houseType": null,
-    "heatMethod": null,
-    "parkngCo": null,
-    "coverPhotoUrl": null,
-    "coverPhotoLocal": null,
-    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021020&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 120
-  },
-  {
-    "id": "lh-rental-2015122300021087",
-    "pblancId": "2015122300021087",
-    "title": "칠곡왜관4 국민임대아파트 예비입주자 모집 (39형, 46형)",
-    "noticeTitle": "칠곡왜관4 국민임대아파트 예비입주자 모집 (39형, 46형)",
-    "type": "nation",
-    "scope": "single",
-    "agency": "LH",
-    "district": "경상북도",
-    "districtId": "gyeongbuk",
-    "status": "closed",
-    "deadline": "2026.11.27",
-    "announceDate": "2026.11.16",
-    "address": "",
-    "lat": null,
-    "lng": null,
-    "geocoded": "none",
-    "area": "39.48~46.9",
-    "depositManwon": 0,
-    "monthlyRentManwon": 0,
-    "depositRange": null,
-    "rentRange": null,
-    "priceUnverified": true,
-    "priceSource": "lh-api",
-    "complexes": [
-      {
-        "name": null,
-        "rows": [
-          {
-            "houseType": "39.48",
-            "area": 39.48,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          },
-          {
-            "houseType": "46.9",
-            "area": 46.9,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          }
-        ]
-      }
-    ],
-    "salePriceManwon": null,
-    "supplyUnits": null,
-    "totalUnits": null,
-    "complexName": null,
-    "pnu": null,
-    "houseType": null,
-    "heatMethod": null,
-    "parkngCo": null,
-    "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload/LSP/OLD/ftproot/Apt/492/단지조감도(2).jpg",
-    "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021087.jpg",
-    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021087&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 121
-  },
-  {
     "id": "lh-rental-2015122300021090",
     "pblancId": "2015122300021090",
     "title": "음성군 국민임대 예비입주자 모집",
@@ -9856,7 +9731,67 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2021/LSE/06/11/2021061144544818.png",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021090.png",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 122
+    "thumbSeed": 120
+  },
+  {
+    "id": "lh-rental-2015122300021087",
+    "pblancId": "2015122300021087",
+    "title": "칠곡왜관4 국민임대아파트 예비입주자 모집 (39형, 46형)",
+    "noticeTitle": "칠곡왜관4 국민임대아파트 예비입주자 모집 (39형, 46형)",
+    "type": "nation",
+    "scope": "single",
+    "agency": "LH",
+    "district": "경상북도",
+    "districtId": "gyeongbuk",
+    "status": "closed",
+    "deadline": "2026.11.27",
+    "announceDate": "2026.11.16",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
+    "area": "39.48~46.9",
+    "depositManwon": 0,
+    "monthlyRentManwon": 0,
+    "depositRange": null,
+    "rentRange": null,
+    "priceUnverified": true,
+    "priceSource": "lh-api",
+    "complexes": [
+      {
+        "name": null,
+        "rows": [
+          {
+            "houseType": "39.48",
+            "area": 39.48,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          },
+          {
+            "houseType": "46.9",
+            "area": 46.9,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          }
+        ]
+      }
+    ],
+    "salePriceManwon": null,
+    "supplyUnits": null,
+    "totalUnits": null,
+    "complexName": null,
+    "pnu": null,
+    "houseType": null,
+    "heatMethod": null,
+    "parkngCo": null,
+    "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload/LSP/OLD/ftproot/Apt/492/단지조감도(2).jpg",
+    "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021087.jpg",
+    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021087&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+    "thumbSeed": 121
   },
   {
     "id": "lh-rental-2015122300021078",
@@ -9940,7 +9875,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2021/LSE/06/14/2021061444565162.JPG",
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021078.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021078&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 123
+    "thumbSeed": 122
   },
   {
     "id": "lh-rental-2015122300021076",
@@ -10080,7 +10015,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021076&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 124
+    "thumbSeed": 123
   },
   {
     "id": "lh-rental-2015122300021066",
@@ -10148,7 +10083,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021066&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 125
+    "thumbSeed": 124
   },
   {
     "id": "lh-rental-2015122300021065",
@@ -10208,7 +10143,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021065&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 126
+    "thumbSeed": 125
   },
   {
     "id": "lh-rental-2015122300021059",
@@ -10260,7 +10195,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021059&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 127
+    "thumbSeed": 126
   },
   {
     "id": "lh-rental-2015122300021037",
@@ -10312,7 +10247,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021037&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-    "thumbSeed": 128
+    "thumbSeed": 127
   },
   {
     "id": "lh-rental-2015122300021035",
@@ -10372,6 +10307,58 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021035&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+    "thumbSeed": 128
+  },
+  {
+    "id": "lh-rental-2015122300021020",
+    "pblancId": "2015122300021020",
+    "title": "원주무실5 국민임대주택 예비입주자 모집",
+    "noticeTitle": "원주무실5 국민임대주택 예비입주자 모집",
+    "type": "nation",
+    "scope": "single",
+    "agency": "LH",
+    "district": "강원특별자치도",
+    "districtId": "gangwon",
+    "status": "closed",
+    "deadline": "2026.12.01",
+    "announceDate": "2026.11.16",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
+    "area": "51.93",
+    "depositManwon": 0,
+    "monthlyRentManwon": 0,
+    "depositRange": null,
+    "rentRange": null,
+    "priceUnverified": true,
+    "priceSource": "lh-api",
+    "complexes": [
+      {
+        "name": null,
+        "rows": [
+          {
+            "houseType": "51.93",
+            "area": 51.93,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          }
+        ]
+      }
+    ],
+    "salePriceManwon": null,
+    "supplyUnits": null,
+    "totalUnits": null,
+    "complexName": null,
+    "pnu": null,
+    "houseType": null,
+    "heatMethod": null,
+    "parkngCo": null,
+    "coverPhotoUrl": null,
+    "coverPhotoLocal": null,
+    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021020&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
     "thumbSeed": 129
   },
   {
@@ -10548,9 +10535,9 @@
     "deadline": "2026.11.25",
     "announceDate": "2026.11.12",
     "address": "울산광역시 중구 다전로 277",
-    "lat": null,
-    "lng": null,
-    "geocoded": "api1-addr-only",
+    "lat": 35.5677171375622,
+    "lng": 129.271695951369,
+    "geocoded": "api1-kakao-address",
     "area": "16.99~36.74",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
@@ -11052,9 +11039,9 @@
     "deadline": "2026.11.25",
     "announceDate": "2026.11.11",
     "address": "인천광역시 부평구 산청로17번길 67",
-    "lat": null,
-    "lng": null,
-    "geocoded": "api1-addr-only",
+    "lat": 37.5103787261779,
+    "lng": 126.697248868806,
+    "geocoded": "api1-kakao-address",
     "area": "44.75",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
@@ -12702,41 +12689,38 @@
     "agency": "LH",
     "district": "충청북도",
     "districtId": "chungbuk",
-    "status": "upcoming",
+    "status": "closed",
     "deadline": "2026.12.16",
     "announceDate": "2026.11.04",
-    "winnerAt": "2027.07.06",
     "address": "",
-    "lat": 36.9888232,
-    "lng": 127.9377968,
-    "geocoded": "official-page",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
     "area": "31.32",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
     "depositRange": null,
     "rentRange": null,
     "priceUnverified": true,
-    "priceSource": "lh-official-table",
+    "priceSource": "lh-api",
     "complexes": [
       {
         "name": null,
         "rows": [
           {
-            "houseType": "45.2600",
+            "houseType": "31.32",
             "area": 31.32,
-            "supplyTotal": 388,
-            "supplyThisRound": 150,
             "deposit": null,
-            "rent": null
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
           }
-        ],
-        "lat": 36.9888232,
-        "lng": 127.9377968
+        ]
       }
     ],
     "salePriceManwon": null,
     "supplyUnits": null,
-    "totalUnits": 388,
+    "totalUnits": null,
     "complexName": null,
     "pnu": null,
     "houseType": null,
@@ -12745,8 +12729,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020974&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-    "thumbSeed": 160,
-    "detailFetchedAt": "2026-12-16T08:12:01.500Z"
+    "thumbSeed": 160
   },
   {
     "id": "lh-rental-2015122300020962",
@@ -12830,9 +12813,9 @@
     "deadline": "2026.11.18",
     "announceDate": "2026.11.02",
     "address": "경기도 오산시 송로 11",
-    "lat": null,
-    "lng": null,
-    "geocoded": "api1-addr-only",
+    "lat": 37.1497490139526,
+    "lng": 127.052726677988,
+    "geocoded": "api1-kakao-address",
     "area": "26.35",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
@@ -14290,9 +14273,9 @@
     "deadline": "2026.11.11",
     "announceDate": "2026.10.27",
     "address": "충청남도 홍성군 홍북읍 홍예로 163",
-    "lat": null,
-    "lng": null,
-    "geocoded": "api1-addr-only",
+    "lat": 36.6432701353249,
+    "lng": 126.679067152941,
+    "geocoded": "api1-kakao-address",
     "area": "29.79~46.53",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
@@ -15951,66 +15934,6 @@
     "thumbSeed": 201
   },
   {
-    "id": "lh-rental-2015122300020907",
-    "pblancId": "2015122300020907",
-    "title": "경남 사천벌리1 영구임대 예비입주자 모집('26.10.16.)",
-    "noticeTitle": "경남 사천벌리1 영구임대 예비입주자 모집('26.10.16.)",
-    "type": "perm",
-    "scope": "single",
-    "agency": "LH",
-    "district": "경상남도",
-    "districtId": "gyeongnam",
-    "status": "closed",
-    "deadline": "2026.10.30",
-    "announceDate": "2026.10.16",
-    "address": "",
-    "lat": null,
-    "lng": null,
-    "geocoded": "none",
-    "area": "26.37~31.32",
-    "depositManwon": 0,
-    "monthlyRentManwon": 0,
-    "depositRange": null,
-    "rentRange": null,
-    "priceUnverified": true,
-    "priceSource": "lh-api",
-    "complexes": [
-      {
-        "name": null,
-        "rows": [
-          {
-            "houseType": "26.37",
-            "area": 26.37,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          },
-          {
-            "houseType": "31.32",
-            "area": 31.32,
-            "deposit": null,
-            "rent": null,
-            "supplyTotal": null,
-            "supplyThisRound": null
-          }
-        ]
-      }
-    ],
-    "salePriceManwon": null,
-    "supplyUnits": null,
-    "totalUnits": null,
-    "complexName": null,
-    "pnu": null,
-    "houseType": null,
-    "heatMethod": null,
-    "parkngCo": null,
-    "coverPhotoUrl": null,
-    "coverPhotoLocal": null,
-    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020907&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-    "thumbSeed": 202
-  },
-  {
     "id": "lh-rental-2015122300021213",
     "pblancId": "2015122300021213",
     "title": "장애인 자립특화형 주택 여기가 입주자 모집공고(경기도 김포시)",
@@ -16047,7 +15970,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021213&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 203
+    "thumbSeed": 202
   },
   {
     "id": "lh-rental-2015122300021212",
@@ -16086,7 +16009,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021212&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 204
+    "thumbSeed": 203
   },
   {
     "id": "lh-rental-2015122300021204",
@@ -16125,7 +16048,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021204&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 205
+    "thumbSeed": 204
   },
   {
     "id": "lh-rental-2015122300021202",
@@ -16164,7 +16087,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021202&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 206
+    "thumbSeed": 205
   },
   {
     "id": "lh-rental-2015122300021186",
@@ -16203,7 +16126,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021186&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 207
+    "thumbSeed": 206
   },
   {
     "id": "lh-rental-2015122300021154",
@@ -16242,7 +16165,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 208
+    "thumbSeed": 207
   },
   {
     "id": "lh-rental-2015122300021150",
@@ -16281,7 +16204,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 209
+    "thumbSeed": 208
   },
   {
     "id": "lh-rental-2015122300021183",
@@ -16319,7 +16242,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021183&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 210
+    "thumbSeed": 209
   },
   {
     "id": "lh-rental-2015122300021182",
@@ -16357,7 +16280,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021182&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 211
+    "thumbSeed": 210
   },
   {
     "id": "lh-rental-2015122300021166",
@@ -16396,7 +16319,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
-    "thumbSeed": 212
+    "thumbSeed": 211
   },
   {
     "id": "lh-rental-2015122300021160",
@@ -16411,7 +16334,6 @@
     "status": "closed",
     "deadline": "2026.12.16",
     "announceDate": "2026.12.03",
-    "winnerAt": "2027.04.14",
     "address": "",
     "lat": null,
     "lng": null,
@@ -16435,7 +16357,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 213
+    "thumbSeed": 212
   },
   {
     "id": "lh-rental-2015122300021163",
@@ -16450,7 +16372,6 @@
     "status": "closed",
     "deadline": "2026.12.16",
     "announceDate": "2026.12.03",
-    "winnerAt": "2027.02.26",
     "address": "",
     "lat": null,
     "lng": null,
@@ -16474,7 +16395,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 214
+    "thumbSeed": 213
   },
   {
     "id": "lh-rental-2015122300021157",
@@ -16489,7 +16410,6 @@
     "status": "closed",
     "deadline": "2026.12.16",
     "announceDate": "2026.12.03",
-    "winnerAt": "2027.04.14",
     "address": "",
     "lat": null,
     "lng": null,
@@ -16513,7 +16433,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021157&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 215
+    "thumbSeed": 214
   },
   {
     "id": "lh-rental-2015122300021156",
@@ -16528,7 +16448,6 @@
     "status": "closed",
     "deadline": "2026.12.16",
     "announceDate": "2026.12.03",
-    "winnerAt": "2027.04.14",
     "address": "",
     "lat": null,
     "lng": null,
@@ -16552,7 +16471,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 216
+    "thumbSeed": 215
   },
   {
     "id": "lh-rental-2015122300021136",
@@ -16590,6 +16509,44 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021136&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+    "thumbSeed": 216
+  },
+  {
+    "id": "lh-rental-2015122300021127",
+    "pblancId": "2015122300021127",
+    "title": "[광주전남지역본부] 고령자 매입임대주택 예비입주자 모집",
+    "noticeTitle": "[광주전남지역본부] 고령자 매입임대주택 예비입주자 모집",
+    "type": "buy",
+    "scope": "regional",
+    "agency": "LH",
+    "district": "전국",
+    "districtId": null,
+    "status": "closed",
+    "deadline": "2026.12.11",
+    "announceDate": "2026.11.26",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
+    "area": "",
+    "depositManwon": 0,
+    "monthlyRentManwon": 0,
+    "depositRange": null,
+    "rentRange": null,
+    "priceUnverified": true,
+    "priceSource": null,
+    "complexes": [],
+    "salePriceManwon": null,
+    "supplyUnits": null,
+    "totalUnits": null,
+    "complexName": null,
+    "pnu": null,
+    "houseType": null,
+    "heatMethod": null,
+    "parkngCo": null,
+    "coverPhotoUrl": null,
+    "coverPhotoLocal": null,
+    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021127&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
     "thumbSeed": 217
   },
   {
@@ -16631,44 +16588,6 @@
     "thumbSeed": 218
   },
   {
-    "id": "lh-rental-2015122300021127",
-    "pblancId": "2015122300021127",
-    "title": "[광주전남지역본부] 고령자 매입임대주택 예비입주자 모집",
-    "noticeTitle": "[광주전남지역본부] 고령자 매입임대주택 예비입주자 모집",
-    "type": "buy",
-    "scope": "regional",
-    "agency": "LH",
-    "district": "전국",
-    "districtId": null,
-    "status": "closed",
-    "deadline": "2026.12.11",
-    "announceDate": "2026.11.26",
-    "address": "",
-    "lat": null,
-    "lng": null,
-    "geocoded": "none",
-    "area": "",
-    "depositManwon": 0,
-    "monthlyRentManwon": 0,
-    "depositRange": null,
-    "rentRange": null,
-    "priceUnverified": true,
-    "priceSource": null,
-    "complexes": [],
-    "salePriceManwon": null,
-    "supplyUnits": null,
-    "totalUnits": null,
-    "complexName": null,
-    "pnu": null,
-    "houseType": null,
-    "heatMethod": null,
-    "parkngCo": null,
-    "coverPhotoUrl": null,
-    "coverPhotoLocal": null,
-    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021127&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 219
-  },
-  {
     "id": "lh-rental-2015122300021105",
     "pblancId": "2015122300021105",
     "title": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
@@ -16705,7 +16624,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 220
+    "thumbSeed": 219
   },
   {
     "id": "lh-rental-2015122300021086",
@@ -16744,7 +16663,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 221
+    "thumbSeed": 220
   },
   {
     "id": "lh-rental-2015122300021134",
@@ -16782,7 +16701,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021134&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 222
+    "thumbSeed": 221
   },
   {
     "id": "lh-rental-2015122300020998",
@@ -16820,7 +16739,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020998&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 223
+    "thumbSeed": 222
   },
   {
     "id": "lh-rental-2015122300021118",
@@ -17184,7 +17103,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021118&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 224
+    "thumbSeed": 223
   },
   {
     "id": "lh-rental-2015122300021074",
@@ -17222,7 +17141,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021074&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 225
+    "thumbSeed": 224
   },
   {
     "id": "lh-rental-2015122300021072",
@@ -17260,7 +17179,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021072&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 226
+    "thumbSeed": 225
   },
   {
     "id": "lh-rental-2015122300021077",
@@ -17298,7 +17217,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021077&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 227
+    "thumbSeed": 226
   },
   {
     "id": "lh-rental-2015122300020997",
@@ -17574,7 +17493,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020997&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 228
+    "thumbSeed": 227
   },
   {
     "id": "lh-rental-2015122300020972",
@@ -18034,7 +17953,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020972&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 229
+    "thumbSeed": 228
   },
   {
     "id": "lh-rental-2015122300020965",
@@ -18072,7 +17991,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020965&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 230
+    "thumbSeed": 229
   },
   {
     "id": "lh-rental-2015122300020944",
@@ -18110,7 +18029,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020944&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 231
+    "thumbSeed": 230
   },
   {
     "id": "lh-rental-2015122300020933",
@@ -18148,7 +18067,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020933&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 232
+    "thumbSeed": 231
   },
   {
     "id": "lh-rental-2015122300020928",
@@ -18186,7 +18105,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020928&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 233
+    "thumbSeed": 232
   },
   {
     "id": "lh-rental-2015122300020945",
@@ -18486,7 +18405,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020945&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 234
+    "thumbSeed": 233
   },
   {
     "id": "lh-rental-2015122300020931",
@@ -18786,7 +18705,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020931&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 235
+    "thumbSeed": 234
   },
   {
     "id": "lh-rental-2015122300020918",
@@ -18824,7 +18743,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020918&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 236
+    "thumbSeed": 235
   },
   {
     "id": "lh-rental-2015122300020923",
@@ -18862,7 +18781,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020923&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 237
+    "thumbSeed": 236
   },
   {
     "id": "lh-rental-2015122300020934",
@@ -18900,7 +18819,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020934&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 238
+    "thumbSeed": 237
   },
   {
     "id": "lh-rental-2015122300020929",
@@ -18938,7 +18857,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020929&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 239
+    "thumbSeed": 238
   },
   {
     "id": "lh-rental-2015122300020927",
@@ -18976,83 +18895,7 @@
     "coverPhotoUrl": null,
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020927&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 240
-  },
-  {
-    "id": "lh-rental-2015122300020922",
-    "pblancId": "2015122300020922",
-    "title": "[제주지역본부-제주시] 든든전세주택 (예비)입주자 모집 공고(분양전환형)",
-    "noticeTitle": "[제주지역본부-제주시] 든든전세주택 (예비)입주자 모집 공고(분양전환형)",
-    "type": "integ",
-    "scope": "regional",
-    "agency": "LH",
-    "district": "제주특별자치도",
-    "districtId": "jeju",
-    "status": "closed",
-    "deadline": "2026.10.28",
-    "announceDate": "2026.10.16",
-    "address": "",
-    "lat": null,
-    "lng": null,
-    "geocoded": "none",
-    "area": "",
-    "depositManwon": 0,
-    "monthlyRentManwon": 0,
-    "depositRange": null,
-    "rentRange": null,
-    "priceUnverified": true,
-    "priceSource": null,
-    "complexes": [],
-    "salePriceManwon": null,
-    "supplyUnits": null,
-    "totalUnits": null,
-    "complexName": null,
-    "pnu": null,
-    "houseType": null,
-    "heatMethod": null,
-    "parkngCo": null,
-    "coverPhotoUrl": null,
-    "coverPhotoLocal": null,
-    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020922&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 241
-  },
-  {
-    "id": "lh-rental-2015122300020900",
-    "pblancId": "2015122300020900",
-    "title": "[경기북부] 청년 매입임대주택 선착순 예비입주자 모집공고 (김포시, 포천시)",
-    "noticeTitle": "[경기북부] 청년 매입임대주택 선착순 예비입주자 모집공고 (김포시, 포천시)",
-    "type": "buy",
-    "scope": "regional",
-    "agency": "LH",
-    "district": "경기도",
-    "districtId": "gyeonggi",
-    "status": "closed",
-    "deadline": "2026.10.29",
-    "announceDate": "2026.10.16",
-    "address": "",
-    "lat": null,
-    "lng": null,
-    "geocoded": "none",
-    "area": "",
-    "depositManwon": 0,
-    "monthlyRentManwon": 0,
-    "depositRange": null,
-    "rentRange": null,
-    "priceUnverified": true,
-    "priceSource": null,
-    "complexes": [],
-    "salePriceManwon": null,
-    "supplyUnits": null,
-    "totalUnits": null,
-    "complexName": null,
-    "pnu": null,
-    "houseType": null,
-    "heatMethod": null,
-    "parkngCo": null,
-    "coverPhotoUrl": null,
-    "coverPhotoLocal": null,
-    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020900&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-    "thumbSeed": 242
+    "thumbSeed": 239
   },
   {
     "id": "lh-sale-2015122300021178",
@@ -19067,6 +18910,7 @@
     "status": "upcoming",
     "deadline": "2026.12.30",
     "announceDate": "2026.12.16",
+    "winnerAt": "2027.04.27",
     "address": "",
     "lat": 37.4526993,
     "lng": 127.0199228,
@@ -19138,8 +18982,8 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/LSE/12/09/2026120969867886.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-2015122300021178.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-    "thumbSeed": 243,
-    "detailFetchedAt": "2026-12-16T08:12:01.946Z"
+    "thumbSeed": 240,
+    "detailFetchedAt": "2026-12-16T22:48:03.057Z"
   },
   {
     "id": "lh-sale-2015122300021220",
@@ -19234,8 +19078,8 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2021/LSE/09/29/2021092945744439.PNG",
     "coverPhotoLocal": "/lh-covers/lh-sale-2015122300021220.png",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021220&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-    "thumbSeed": 244,
-    "detailFetchedAt": "2026-12-16T08:12:02.217Z"
+    "thumbSeed": 241,
+    "detailFetchedAt": "2026-12-16T22:48:03.365Z"
   },
   {
     "id": "lh-sale-2015122300021200",
@@ -19290,8 +19134,8 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2023/LSE/07/12/2023071253768250.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-2015122300021200.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021200&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-    "thumbSeed": 245,
-    "detailFetchedAt": "2026-12-16T08:12:02.101Z"
+    "thumbSeed": 242,
+    "detailFetchedAt": "2026-12-16T22:48:03.464Z"
   },
   {
     "id": "lh-sale-2015122300021137",
@@ -19399,7 +19243,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/LSE/11/19/2026111969506092.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-2015122300021137.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021137&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-    "thumbSeed": 246
+    "thumbSeed": 243
   },
   {
     "id": "lh-sale-2015122300021062",
@@ -19415,9 +19259,9 @@
     "deadline": "2026.11.25",
     "announceDate": "2026.11.12",
     "address": "울산광역시 울주군 범서읍 다운서사로 240",
-    "lat": null,
-    "lng": null,
-    "geocoded": "api1-addr-only",
+    "lat": 35.5938806430492,
+    "lng": 129.276918639,
+    "geocoded": "api1-kakao-address",
     "area": "55.93",
     "depositManwon": 0,
     "monthlyRentManwon": 0,
@@ -19459,7 +19303,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2023/LSE/11/29/2023112955291518.JPG",
     "coverPhotoLocal": "/lh-covers/lh-sale-2015122300021062.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021062&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-    "thumbSeed": 247
+    "thumbSeed": 244
   },
   {
     "id": "lh-sale-0000061204",
@@ -19536,7 +19380,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/11/04/2026110469295790.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-0000061204.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061204&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-    "thumbSeed": 248
+    "thumbSeed": 245
   },
   {
     "id": "lh-sale-0000061192",
@@ -19597,7 +19441,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/10/23/2025072462795203.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-0000061192.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061192&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-    "thumbSeed": 249
+    "thumbSeed": 246
   },
   {
     "id": "lh-sale-0000061199",
@@ -19682,7 +19526,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/11/02/2020122942609767.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-0000061199.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061199&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-    "thumbSeed": 250
+    "thumbSeed": 247
   },
   {
     "id": "lh-sale-0000061189",
@@ -19743,7 +19587,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/10/27/2026102769173647.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-0000061189.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061189&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-    "thumbSeed": 251
+    "thumbSeed": 248
   },
   {
     "id": "lh-sale-0000061197",
@@ -19796,7 +19640,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/10/29/2024010255746918.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-0000061197.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061197&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-    "thumbSeed": 252
+    "thumbSeed": 249
   },
   {
     "id": "lh-sale-2015122300020936",
@@ -19936,7 +19780,7 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/LSE/10/27/2026102769163602.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-2015122300020936.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020936&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-    "thumbSeed": 253
+    "thumbSeed": 250
   },
   {
     "id": "lh-sale-0000061165",
@@ -20005,7 +19849,152 @@
     "coverPhotoUrl": "https://apply.lh.or.kr/upload/Files/upload_dec/2026/HSL/10/12/2026042866645394.jpg",
     "coverPhotoLocal": "/lh-covers/lh-sale-0000061165.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061165&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-    "thumbSeed": 254
+    "thumbSeed": 251
+  },
+  {
+    "id": "lh-rental-2015122300020907",
+    "pblancId": "2015122300020907",
+    "title": "경남 사천벌리1 영구임대 예비입주자 모집('26.10.16.)",
+    "noticeTitle": "경남 사천벌리1 영구임대 예비입주자 모집('26.10.16.)",
+    "type": "perm",
+    "scope": "single",
+    "agency": "LH",
+    "district": "경상남도",
+    "districtId": "gyeongnam",
+    "status": "closed",
+    "deadline": "2026.10.30",
+    "announceDate": "2026.10.16",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
+    "area": "26.37~31.32",
+    "depositManwon": 0,
+    "monthlyRentManwon": 0,
+    "depositRange": null,
+    "rentRange": null,
+    "priceUnverified": true,
+    "priceSource": "lh-api",
+    "complexes": [
+      {
+        "name": null,
+        "rows": [
+          {
+            "houseType": "26.37",
+            "area": 26.37,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          },
+          {
+            "houseType": "31.32",
+            "area": 31.32,
+            "deposit": null,
+            "rent": null,
+            "supplyTotal": null,
+            "supplyThisRound": null
+          }
+        ]
+      }
+    ],
+    "salePriceManwon": null,
+    "supplyUnits": null,
+    "totalUnits": null,
+    "complexName": null,
+    "pnu": null,
+    "houseType": null,
+    "heatMethod": null,
+    "parkngCo": null,
+    "coverPhotoUrl": null,
+    "coverPhotoLocal": null,
+    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020907&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+    "thumbSeed": 202,
+    "officialNoticeStatus": "접수마감",
+    "officialStatusCheckedAt": "2026-12-16T22:38:05.259Z",
+    "collectionMethod": "official-detail-reconciliation"
+  },
+  {
+    "id": "lh-rental-2015122300020922",
+    "pblancId": "2015122300020922",
+    "title": "[제주지역본부-제주시] 든든전세주택 (예비)입주자 모집 공고(분양전환형)",
+    "noticeTitle": "[제주지역본부-제주시] 든든전세주택 (예비)입주자 모집 공고(분양전환형)",
+    "type": "integ",
+    "scope": "regional",
+    "agency": "LH",
+    "district": "제주특별자치도",
+    "districtId": "jeju",
+    "status": "closed",
+    "deadline": "2026.10.28",
+    "announceDate": "2026.10.16",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
+    "area": "",
+    "depositManwon": 0,
+    "monthlyRentManwon": 0,
+    "depositRange": null,
+    "rentRange": null,
+    "priceUnverified": true,
+    "priceSource": null,
+    "complexes": [],
+    "salePriceManwon": null,
+    "supplyUnits": null,
+    "totalUnits": null,
+    "complexName": null,
+    "pnu": null,
+    "houseType": null,
+    "heatMethod": null,
+    "parkngCo": null,
+    "coverPhotoUrl": null,
+    "coverPhotoLocal": null,
+    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020922&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+    "thumbSeed": 241,
+    "officialNoticeStatus": "접수마감",
+    "officialStatusCheckedAt": "2026-12-16T22:38:05.259Z",
+    "collectionMethod": "official-detail-reconciliation"
+  },
+  {
+    "id": "lh-rental-2015122300020900",
+    "pblancId": "2015122300020900",
+    "title": "[경기북부] 청년 매입임대주택 선착순 예비입주자 모집공고 (김포시, 포천시)",
+    "noticeTitle": "[경기북부] 청년 매입임대주택 선착순 예비입주자 모집공고 (김포시, 포천시)",
+    "type": "buy",
+    "scope": "regional",
+    "agency": "LH",
+    "district": "경기도",
+    "districtId": "gyeonggi",
+    "status": "closed",
+    "deadline": "2026.10.29",
+    "announceDate": "2026.10.16",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "geocoded": "none",
+    "area": "",
+    "depositManwon": 0,
+    "monthlyRentManwon": 0,
+    "depositRange": null,
+    "rentRange": null,
+    "priceUnverified": true,
+    "priceSource": null,
+    "complexes": [],
+    "salePriceManwon": null,
+    "supplyUnits": null,
+    "totalUnits": null,
+    "complexName": null,
+    "pnu": null,
+    "houseType": null,
+    "heatMethod": null,
+    "parkngCo": null,
+    "coverPhotoUrl": null,
+    "coverPhotoLocal": null,
+    "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020900&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+    "thumbSeed": 242,
+    "officialNoticeStatus": "접수마감",
+    "officialStatusCheckedAt": "2026-12-16T22:38:05.259Z",
+    "collectionMethod": "official-detail-reconciliation"
   },
   {
     "id": "lh-rental-2015122300021192",
@@ -20077,7 +20066,7 @@
     "coverPhotoLocal": "/lh-covers/lh-rental-2015122300021192.jpg",
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
     "thumbSeed": 39,
-    "detailFetchedAt": "2026-12-16T08:12:02.302Z",
+    "detailFetchedAt": "2026-12-16T22:48:03.531Z",
     "officialNoticeStatus": "정정공고중",
     "officialStatusCheckedAt": "2026-12-16T07:28:53.171Z",
     "collectionMethod": "official-detail-reconciliation"
@@ -21153,9 +21142,9 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020906&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 25,
-    "detailFetchedAt": "2026-12-16T08:12:02.482Z",
+    "detailFetchedAt": "2026-12-16T22:48:03.811Z",
     "officialNoticeStatus": "공고중",
-    "officialStatusCheckedAt": "2026-12-15T11:58:03.289Z",
+    "officialStatusCheckedAt": "2026-12-16T22:38:05.259Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -24255,9 +24244,9 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020823&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 21,
-    "detailFetchedAt": "2026-12-16T08:12:02.768Z",
+    "detailFetchedAt": "2026-12-16T22:48:03.869Z",
     "officialNoticeStatus": "공고중",
-    "officialStatusCheckedAt": "2026-12-15T11:58:03.289Z",
+    "officialStatusCheckedAt": "2026-12-16T22:38:05.259Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -29064,9 +29053,9 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020799&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "thumbSeed": 21,
-    "detailFetchedAt": "2026-12-16T08:12:02.958Z",
+    "detailFetchedAt": "2026-12-16T22:48:04.393Z",
     "officialNoticeStatus": "공고중",
-    "officialStatusCheckedAt": "2026-12-15T11:58:03.289Z",
+    "officialStatusCheckedAt": "2026-12-16T22:38:05.259Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -40041,7 +40030,7 @@
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020730&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
     "thumbSeed": 202,
     "officialNoticeStatus": "공고중",
-    "officialStatusCheckedAt": "2026-12-15T11:58:03.289Z",
+    "officialStatusCheckedAt": "2026-12-16T22:38:05.259Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -48158,9 +48147,9 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020988&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 192,
-    "detailFetchedAt": "2026-12-16T08:12:03.103Z",
+    "detailFetchedAt": "2026-12-16T22:48:04.466Z",
     "officialNoticeStatus": "공고중",
-    "officialStatusCheckedAt": "2026-12-15T11:58:03.289Z",
+    "officialStatusCheckedAt": "2026-12-16T22:38:05.259Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -48446,9 +48435,9 @@
     "coverPhotoLocal": null,
     "sourceUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020649&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
     "thumbSeed": 196,
-    "detailFetchedAt": "2026-12-16T08:12:03.098Z",
+    "detailFetchedAt": "2026-12-16T22:48:04.406Z",
     "officialNoticeStatus": "정정공고중",
-    "officialStatusCheckedAt": "2026-12-15T11:58:03.289Z",
+    "officialStatusCheckedAt": "2026-12-16T22:38:05.259Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -52717,9 +52706,9 @@
     ],
     "depositRange": null,
     "rentRange": null,
-    "detailFetchedAt": "2026-12-16T08:12:03.194Z",
+    "detailFetchedAt": "2026-12-16T22:48:04.783Z",
     "officialNoticeStatus": "공고중",
-    "officialStatusCheckedAt": "2026-12-15T11:58:03.289Z",
+    "officialStatusCheckedAt": "2026-12-16T22:38:05.259Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
@@ -54224,9 +54213,9 @@
     ],
     "depositRange": null,
     "rentRange": null,
-    "detailFetchedAt": "2026-12-16T08:12:03.722Z",
+    "detailFetchedAt": "2026-12-16T22:48:05.126Z",
     "officialNoticeStatus": "공고중",
-    "officialStatusCheckedAt": "2026-12-15T11:58:03.289Z",
+    "officialStatusCheckedAt": "2026-12-16T22:38:05.259Z",
     "collectionMethod": "official-detail-reconciliation"
   },
   {
