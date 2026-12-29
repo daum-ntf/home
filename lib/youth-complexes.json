@@ -1,5 +1,20 @@
 [
   {
+    "homeCode": "20000589",
+    "homeName": "2026년 3차 공공임대 모집공고",
+    "gu": "",
+    "address": "",
+    "subway": "",
+    "depositLowWon": null,
+    "rentLowWon": null,
+    "totalUnits": 1609,
+    "phone": "1600-3456",
+    "homepage": "https://www.i-sh.co.kr/app/index.do",
+    "lat": 0,
+    "lng": 0,
+    "photoUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=0c884df430574e69af1743cfe6a3d76c&fileSn=1"
+  },
+  {
     "homeCode": "20000531",
     "homeName": "노량진역 더써밋타워",
     "gu": "동작구",
@@ -742,11 +757,11 @@
     "subway": "6호선 상수역 3번출구 473m",
     "depositLowWon": 51000000,
     "rentLowWon": 490000,
-    "totalUnits": 95,
-    "phone": "02-6052-5335",
-    "homepage": "https://www.creaone.kr/kr/index.php",
-    "lat": 37.5454085,
-    "lng": 126.9254097,
+    "totalUnits": null,
+    "phone": "",
+    "homepage": "",
+    "lat": 0,
+    "lng": 0,
     "photoUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=dcefca12204c4200ad7ac9151f9cf6f3&fileSn=18"
   },
   {
@@ -1513,21 +1528,6 @@
     "lat": 0,
     "lng": 0,
     "photoUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=63bbf5888a4245dcb58d6c9be60d93e1&fileSn=24"
-  },
-  {
-    "homeCode": "20000589",
-    "homeName": "2026년 2차 공공임대 모집공고",
-    "gu": "",
-    "address": "",
-    "subway": "",
-    "depositLowWon": null,
-    "rentLowWon": null,
-    "totalUnits": null,
-    "phone": "",
-    "homepage": "",
-    "lat": 0,
-    "lng": 0,
-    "photoUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=0c884df430574e69af1743cfe6a3d76c&fileSn=1"
   },
   {
     "homeCode": "20000414",
